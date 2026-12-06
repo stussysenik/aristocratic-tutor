@@ -74,3 +74,132 @@ Append-only. One dated line/entry per learning.
 
 ### Notes
 - Update this file after each diagnostic/teaching turn when understanding is demonstrated or a hole is exposed.
+
+## 2026-12-06 — Learning Session: Design Engineering (teach turn 5)
+
+- Session name: `design-engineering-2026-12-06`
+- Mode: socratic-tutor (diagnostic -> teaching loop -> mastery check)
+- Topic: Design engineering (design meets engineering)
+- Status: teaching turn 5 answered; retest queued
+- Holes:
+  - Turn 5: user asked whether the redefinition is new. Answered: reframing feel as engineering problem; motion is one owned slice, not the whole role. Retest: next concrete artifact should separate feel vs works without motion-only framing.
+
+## 2026-12-06 — Learning Session: Design Engineering (teach turn 6)
+
+- Status: teaching turn 6 partial; retest queued
+- Holes:
+  - Turn 6: user named unclickable and some accessibility for disabled button; vague on concrete affordances (focus, screen-reader name/state, visual contrast, reason). Next probe: keyboard/screen-reader behavior
+
+## 2026-12-06 — Learning Session: Design Engineering (teach turn 7)
+
+- Status: teaching turn 7 explained; retest queued
+- Holes:
+  - Turn 7: user said disabled = untouchable and should read out loud; vague on concrete output. Explained: screen reader should announce name, role, disabled state (example: "Save, button, dimmed"); visual should still show state and reason when possible. Retest: what should appear near a disabled Save button when the form is incomplete
+
+## 2026-12-06 — Learning Session: Design Engineering (teach turn 8)
+
+- Status: teaching turn 8 probing
+- Holes:
+  - Turn 8: user suggested clicking disabled Save could open dialog, or inputs should show incompleteness; contradiction exposed (disabled = not clickable) but not resolved. Probe: can a disabled button receive a click
+
+## 2026-12-06 — Learning Session: Design Engineering (teach turn 9)
+
+- Status: teaching turn 9 progressing
+- Holes:
+  - Turn 9: user correctly answered disabled button cannot receive click. Reconcile with earlier “click to show dialog” suggestion still pending; probe moved to how incompleteness is communicated
+
+## 2026-12-06 — Learning Session: Design Engineering (teach turn 10)
+
+- Status: teaching turn 10 probing
+- Holes:
+  - Turn 10: user said “bumpers in read” near incomplete inputs; likely means red borders/markers but unclear. Clarification needed
+
+## 2026-12-06 — Learning Session: Design Engineering (teach turn 11)
+
+- Status: teaching turn 11 explained; retest queued
+- Holes:
+  - Turn 11: user could not name non-color incomplete-field cues; guessed haptics. Explained: text near field (e.g. "Email is required"), icon/label clarity, and screen-reader state; color not sole signal. Retest: where should the error message appear
+
+## 2026-12-06 — Learning Session: Design Engineering (teach turn 12)
+
+- Status: teaching turn 12 probing
+- Holes:
+  - Turn 12: user placed error “right near” or “inside the input”; near is good, inside-input confusion remains. Probe: what happens to inside-input message when typing starts
+
+## 2026-12-06 — Learning Session: Design Engineering (teach turn 13)
+
+- Status: teaching turn 13 probing
+- Holes:
+  - Turn 13: user thinks inside-input error disappears while typing and may update character-by-character; contradiction surfaced (disappearing message cannot be read). Probe: readability while typing
+
+## 2026-12-06 — Learning Session: Design Engineering (teach turn 14)
+
+- Status: teaching turn 14 probing
+- Holes:
+  - Turn 14: user suggested error text on the right of the field after inside-input conflict. Partial: can work on wide layouts, weak on narrow screens and reading order. Next probe: phone width
+
+## 2026-12-06 — Learning Session: Design Engineering (teach turn 15)
+
+- Status: teaching turn 15 explained; retest queued
+- Holes:
+  - Turn 15: user could not place error on narrow phone after misses. Explained: put error text on line under field so it stays visible while typing and stays close to field. Retest: visibility while typing
+
+## 2026-12-06 — Learning Session: Design Engineering (teach turn 16)
+
+- Status: teaching turn 16 explained with ASCII; retest queued
+- Holes:
+  - Turn 16: user asked for ASCII and said idk on message disappearance. Showed before/after; retest: should error stay after valid input
+
+## 2026-12-06 — Learning Session: Design Engineering (teach turn 17)
+
+- Status: teaching turn 17 progressing
+- Holes:
+  - Turn 17: user correctly answered error should not stay after valid input. Next probe: when should the error first appear
+
+## 2026-12-06 — Learning Session: Design Engineering (teach turn 18)
+
+- Status: teaching turn 18 probing
+- Holes:
+  - Turn 18: user proposed showing error only after Save when incomplete; good partial rule. Missing: user may leave field early and needs feedback before Save. Probe: blur/leave-field case
+
+## 2026-12-06 — Learning Session: Design Engineering (teach turn 19)
+
+- Status: teaching turn 19 explained; retest queued
+- Holes:
+  - Turn 19: user said “as soon as you leave it” and noted strictness depends. Correct direction. Explained tradeoff: early noisy errors feel harsh; late-only errors hide problems. Common rule: show after leave/submit, clear as soon as fixed. Retest: when to clear
+
+## 2026-12-06 — Learning Session: Design Engineering (teach turn 20)
+
+- Status: teaching turn 20 probing
+- Holes:
+  - Turn 20: user said clear error “after it's wrong evaluation” (ambiguous). Probe: whether ana@mail.com is valid
+
+## 2026-12-06 — Learning Session: Design Engineering (teach turn 21)
+
+- Status: teaching turn 21 progressing
+- Holes:
+  - Turn 21: user reconciled valid input means error goes away. Next probe: summarize disabled Save + field error relationship
+
+## 2026-12-06 — Learning Session: Design Engineering (teach turn 22)
+
+- Status: teaching turn 22 probing
+- Holes:
+  - Turn 22: asked why Save still disabled; user answered “it gets de-disabled” (condition mismatch). Probe: incomplete form => disabled or enabled
+
+## 2026-12-06 — Learning Session: Design Engineering (teach turn 22 follow-up)
+
+- Status: teaching turn 22 corrected
+- Holes:
+  - Turn 22 follow-up: user corrected to incomplete form => Save disabled. Next probe: connect disabled Save to visible reason
+
+## 2026-12-06 — Learning Session: Design Engineering (teach turn 23)
+
+- Status: teaching turn 23 progressing
+- Holes:
+  - Turn 23: user connected disabled Save reason to Email is required message (correct). Next probe: what action user should take next
+
+## 2026-12-06 — Learning Session: Design Engineering (switch to motion)
+
+- Status: switched subskill after user feedback
+- Holes:
+  - User felt disabled-button drill was not productive; switch to Motion & interaction
