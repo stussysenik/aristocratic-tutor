@@ -146,3 +146,6 @@ Append-only. Decisions and why.
 ## 2026-12-07 - Card mechanism
 - cards/: one card per graded exercise (pass or fail), indexed in cards/index.md; first card is grid-1
 - Trust chain kept: card -> exercise ID -> check output in LEARNING.md
+
+## 2026-12-07 - Flexbox miss
+- H-1 logged: shrink weight is flex-shrink x basis, not flex-grow; the zero-basis sibling cannot pay the deficit
