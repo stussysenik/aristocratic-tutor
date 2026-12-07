@@ -111,3 +111,6 @@ Append-only. Decisions and why.
 
 ## 2026-12-06 — SKILL: before/after case blocks
 - State changes render as `Case N - title` with `before:` / `after:` lines
+
+## 2026-12-06 — Task: staff renderer
+- tasks/001-staff-renderer.md: note line -> staff SVG via preview.sh; tests pin pitch -> y position
