@@ -397,3 +397,6 @@ Append-only. One dated line/entry per learning.
 - Session 0 (baseline diagnostic, 5 probes): cssgrid-1, react-1, eval-1, sql-1, softmax-1 (due hole)
 - cssgrid-1 (asked): auto-fit/minmax grid at 700px vs 480px, 3 items - answer pending
   - Verified in Chrome 2026-12-07: 700px -> `344px 344px`; 480px -> `480px`
+- Expanded 2026-12-07: Ramp and Jane Street added; L1-L4 level ladder built on evidence, not credentials
+- level-1 (asked): current evidence inventory (years, shipped, open source, research) and first target level - answer pending
+- cssgrid-1 still pending

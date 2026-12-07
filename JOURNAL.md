@@ -129,3 +129,8 @@ Append-only. Decisions and why.
 ## 2026-12-07 — Exact listing duties recovered
 - Filled [title] gaps with posting text: Baseten FDE + FDE (Training), Notion Early Career (AI), Perplexity AI Researcher
 - Still title-only: Perplexity Applied AI Architect (NYC), the Art Director/brand roles, Notion Product Design Intern
+
+## 2026-12-07 — Ramp and Jane Street added
+- tasks/002: Ramp roles (design engineer, applied AI fullstack, FDE x2, product design) and Jane Street roles (SWE, front end, low latency, compiler) with exact requirements
+- Added the L1-L4 level ladder: the self-studied PhD equivalent is a reproducible artifact plus public code plus production systems plus math rigor
+- Cohort: added the quantitative-reasoning session; session 0 now includes level calibration

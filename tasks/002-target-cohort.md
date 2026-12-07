@@ -1,9 +1,9 @@
 # Task 002 - Target cohort: Perplexity, Notion, Baseten (SF/NYC)
 
 Mined 2026-12-07 from the companies' own boards (Ashby) and the listings they
-link to. Role families requested: design engineer, staff AI/ML, forward
-deployed, creative director, MTS frontier research, product designer, early
-career AI.
+link to. Targets: Perplexity, Notion, Baseten, Ramp, Jane Street. Role families
+requested: design engineer, staff AI/ML, forward deployed, creative director,
+MTS frontier research, product designer, early career AI.
 
 Marker: `[text]` = requirements read from the posting text; `[title]` = the
 posting exists but only its title, location, or comp was readable. No
@@ -128,6 +128,70 @@ https://www.perplexity.ai/careers - https://www.notion.com/careers - https://www
 - Baseten - Base Labs Fellowship - SF - $18,750/mo `[title]`
 - Baseten - AI Engineer - SF - $220-260K `[title]`
 
+## Added targets - Ramp and Jane Street (mined 2026-12-07)
+
+Ramp (NY HQ, SF office) says the level philosophy out loud: "slope over
+intercept", "we care less about where you trained and more about what you've
+built".
+
+- Ramp - Design Engineer - NY - $172-440K `[text]`
+  Design + front-end; AI-first workflow (LLM -> Cursor/Claude -> Figma);
+  high-craft product surfaces; semantic HTML, modern CSS, React/TS;
+  performance and accessibility (semantics, focus, reduced motion, Core Web
+  Vitals); portfolio; systems mindset.
+  https://jobs.ashbyhq.com/Ramp/b68aca53-16c0-4ced-ab1d-e8beb2940b4f
+- Ramp - Applied AI Engineer, Fullstack - NY/SF - $204.4-352K `[text]`
+  Financial Intelligence team; agentic analysis, FP&A, book close; React UI
+  through APIs and data contracts; BI-quality dense interfaces; complex
+  client state.
+  https://jobs.ashbyhq.com/ramp/6a7e382f-240a-4952-b9e5-7fe2b3856bc9
+- Ramp - Software Engineer, Forward Deployed, Enterprise Product - NY/SF -
+  $189-330K `[text]`
+  Core FDE org, agent-first and customer-facing; deliver end to end; build
+  agents that autonomously implement solutions; work with Sales, Solutions,
+  CS, AM; 3+ yrs preferred.
+  https://jobs.ashbyhq.com/ramp/09360e92-fc95-4ba6-9611-dfefd60b13ce
+- Ramp - Software Engineer, Forward Deployed, AI Solutions - NY - $189-330K
+  `[text]`
+  Ship production AI workflows (agents, automations, integrations);
+  discovery; requirements incl. security, privacy, reliability, performance,
+  cost; prototype; architecture, data flow, permissions, evals, acceptance
+  tests, monitoring, runbooks; measure quality, adoption, cost. LLM systems,
+  RAG, evals; Python/TS/Java/Go; cloud.
+  https://jobs.ashbyhq.com/Ramp/b614563f-3ce6-4dca-b5ba-0e5a6c8bda27
+- Ramp - Product Designer - NY - $188-440K `[title]`; Principal Product
+  Designer, Design Systems Lead - NY/SF/Remote - $280-385K `[title]`;
+  Director, Product Design - NY `[title]`; Head of Brand Design - NY
+  `[title]`; Principal Brand Designer - NY - $200-275K `[title]`
+- Ramp - Machine Learning Engineer - NY/Remote - $200-330K `[title]`; Research
+  Engineer, Agentic Systems `[title]`; Research Engineer, Benchmarks &
+  Evaluation - NY - $204.4-352K `[title]`; Data Scientist - NY/SF -
+  $137-297K `[title]`; Applied Scientist Intern - NY - $12.5K/mo `[title]`
+  https://jobs.ashbyhq.com/ramp
+
+Jane Street (NYC; trading firm, so the role families do not all exist):
+
+- Jane Street - Software Engineer - NYC - $300K base + discretionary bonus
+  `[text]`
+  Top-notch programming; "no specific checklist"; they do NOT expect FP,
+  OCaml, Python or finance experience and teach it. OCaml is primary, Python
+  for research/trading/ML; 1M+ lines of open source.
+  https://www.janestreet.com/join-jane-street/position/4274288002
+- Jane Street - Software Engineer (students and new grads) - NYC - $300K base
+  `[text]` Same text, new-grad track.
+  https://www.janestreet.com/join-jane-street/position/8594541002
+- Jane Street - Front End Software Engineer - NYC - $300K base `[text]`
+  Browser-based tools for trading infrastructure; CSS/DOM fundamentals; UI
+  framework principles (Vue, Angular, React, Flutter); sophisticated UI polish;
+  typed functional programming interest (Elm, ReasonML, Purescript, TS a
+  plus); full stack incl. databases; work directly with traders.
+  https://www.janestreet.com/join-jane-street/position/6184529002
+- Jane Street - Low-Latency Engineer, Compiler Engineer, Programming Language
+  Engineer - NYC `[text partial]`
+- No design, FDE or creative-director roles found; the closest design surface
+  is Front End SWE. Quantitative research/trading roles exist but were not
+  captured this session.
+
 ## Ideal candidate - the intersection of the listings
 
 1. Crafts in the browser: semantic HTML, modern CSS, React + TypeScript,
@@ -145,6 +209,38 @@ https://www.perplexity.ai/careers - https://www.notion.com/careers - https://www
 7. Shows public evidence: portfolio, GitHub, blog, demos - and communicates
    trade-offs under pressure.
 
+## Level ladder - matching the others without the credential
+
+Levels are read from the listings' own signals (years, scope, comp), not from
+titles. Comp ranges overlap because companies hire across levels in one req.
+
+- L1 early career (0-2 yrs): Notion Early Career (AI) $130-150K; Perplexity
+  MTS AI Products (Early Career) $180-270K; Baseten Fellowship $18,750/mo;
+  Jane Street new-grad SWE $300K base. Evidence: fundamentals, one shipped
+  project, AI exposure.
+- L2 mid (2-5): Perplexity Design Engineer (3+); Ramp Design Engineer;
+  Baseten FDE (2+); Ramp FDE (3+ preferred); Jane Street Front End. Evidence:
+  owns features end to end, one craft spike.
+- L3 senior (5-8): Perplexity Applied AI (6+); Notion FDE Architect (5+);
+  Baseten Research Scientist; Jane Street experienced SWE. Evidence: owns
+  systems, sets direction in a domain.
+- L4 staff/principal (8+): Notion Staff SWE $299-352K; Ramp Principal PD
+  $280-385K; Perplexity AI Researcher $220-485K. Evidence: technical
+  direction across teams, or a research agenda.
+
+Self-studied equivalent of a PhD - what a lab actually reads:
+- Baseten states it: a PhD or prior Research Scientist title is not required;
+  evidence may be a paper, an open-source project, or a strong experimental
+  investigation, with depth in RL, evals, agent systems, synthetic data, or
+  methodology.
+- Perplexity research asks 2-6+ yrs on relevant projects; publications are a
+  nice-to-have, not a gate.
+- Jane Street: "no specific checklist", "more interested in how you think and
+  learn than what you currently know".
+- So the credential substitute is a reproducible artifact (paper-quality
+  experiment, read by others) + public code + production systems + math rigor
+  (probability, linear algebra, optimization).
+
 ## Cohort plan
 
 One cohort, one shared spine, then role branches. Each session is a tutoring
@@ -152,20 +248,26 @@ batch of 5 graded exercises (SKILL.md) and leaves one artifact.
 
 | # | Session | Track | Serves | Artifact |
 |---|---|---|---|---|
-| 0 | Baseline diagnostic | all | calibrate | stage map |
-| 1 | CSS layout + type system | browser | DE, PD, CD | pricing card, screenshot |
-| 2 | React + TS component API | browser | DE, PD, EC | Tabs component + type tests |
-| 3 | Motion + interaction polish | browser | DE, PD, CD | tab indicator, toast, before/after |
-| 4 | Design system + marketing page | browser | DE, CD | launch page, tokens, CMS schema |
-| 5 | LLM API + tool calling | applied AI | AI, FDE, EC | mini agent, 2 tools |
-| 6 | Agent harness + context | applied AI | AI, FDE | long-running loop + trace |
-| 7 | Evals + RAG/memory | applied AI | AI, R, FDE | eval harness on a golden set |
-| 8 | Python service + SQL | systems | AI, FDE, EC | API + Postgres + Redis |
-| 9 | Inference basics | systems | AI, R | latency/throughput benchmark |
-| 10 | FDE engagement | forward deployed | FDE | discovery -> architecture -> demo -> runbook |
-| 11 | Paper reproduction | research | R | toy experiment + note |
-| 12 | Research write-up | research | R | 2-page report |
-| 13 | Portfolio + interview loop | all | all | 3 case studies, resume mapped |
+| 0 | Baseline diagnostic + level calibration | all | all | stage map, level target |
+| 1 | CSS layout + type system | browser | DE, PD, CD, RA | pricing card, screenshot |
+| 2 | React + TS component API | browser | DE, PD, EC, RA, JS | Tabs component + type tests |
+| 3 | Motion + interaction polish | browser | DE, PD, CD, JS | tab indicator, toast, before/after |
+| 4 | Design system + marketing page | browser | DE, CD, RA | launch page, tokens, CMS schema |
+| 5 | Quantitative reasoning | math | JS, AI, R | probability + estimation drill set |
+| 6 | LLM API + tool calling | applied AI | AI, FDE, EC, RA | mini agent, 2 tools |
+| 7 | Agent harness + context | applied AI | AI, FDE, RA | long-running loop + trace |
+| 8 | Evals + RAG/memory | applied AI | AI, R, FDE, RA | eval harness on a golden set |
+| 9 | Python service + SQL | systems | AI, FDE, EC, RA | API + Postgres + Redis |
+| 10 | Inference basics | systems | AI, R, JS | latency/throughput benchmark |
+| 11 | FDE engagement | forward deployed | FDE, RA | discovery -> architecture -> demo -> runbook |
+| 12 | Paper reproduction | research | R, AI | toy experiment + note |
+| 13 | Research write-up | research | R, AI | 2-page report |
+| 14 | Portfolio + interview loop | all | all | 3 case studies, resume mapped |
+
+Serves: DE design engineer, PD product designer, CD creative, AI staff AI/ML,
+FDE forward deployed, R research, EC early career, RA Ramp, JS Jane Street.
+Ramp adds no new session: it is served by 1-4, 6-9, 11, 14. Jane Street adds
+session 5 and sharpens 2, 3, 10.
 
 Pace: 2 sessions/week ~ 7 weeks; 1/week ~ 13 weeks.
 
