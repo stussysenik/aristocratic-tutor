@@ -1,7 +1,7 @@
 # Goals & roadmaps
 
 ## Goal 1 - Frontier AI product roles (SF/NYC)
-`Goal: frontier AI product roles at Perplexity, Notion, Baseten, Ramp, Jane Street, Google, Windmill - by 2027-06`
+`Goal: frontier AI product roles at Perplexity, Notion, Baseten, Ramp, Jane Street, Google, Windmill, Software Mansion, Mistral - by 2027-06`
 
 Targets: design engineer, product designer, UX/UI designer, applied AI / staff
 AI-ML, forward deployed, frontier research, early career AI, software engineer,

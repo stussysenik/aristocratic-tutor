@@ -399,5 +399,6 @@ Append-only. One dated line/entry per learning.
   - Verified in Chrome 2026-12-07: 700px -> `344px 344px`; 480px -> `480px`
 - Expanded 2026-12-07: Ramp and Jane Street added; L1-L4 level ladder built on evidence, not credentials
 - Expanded 2026-12-07: Google and Windmill added; Google design roles are 8-15 yrs, so the entry surface there is SWE II Early Career / UX Engineer
+- Expanded 2026-12-07: Software Mansion (Kraków, RN library makers) and Mistral (Paris HQ, Amsterdam office) added; geography now Europe too
 - level-1 still pending (same question: current evidence + first target level)
 - cssgrid-1 still pending

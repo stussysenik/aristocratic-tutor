@@ -2,9 +2,11 @@
 
 Mined 2026-12-07 from the companies' own boards (Ashby) and the listings they
 link to. Targets: Perplexity, Notion, Baseten, Ramp, Jane Street, Google,
-Windmill. Role families requested: design engineer, staff AI/ML, forward
-deployed, creative director, MTS frontier research, product designer, early
-career AI, UX/UI design, software engineering, sales-adjacent.
+Windmill, Software Mansion, Mistral. Role families requested: design engineer,
+staff AI/ML, forward deployed, creative director, MTS frontier research,
+product designer, early career AI, UX/UI design, software engineering,
+sales-adjacent. Geography widened on request from SF/NYC to also include
+Europe (Poland, France, Netherlands).
 
 Marker: `[text]` = requirements read from the posting text; `[title]` = the
 posting exists but only its title, location, or comp was readable. No
@@ -250,6 +252,50 @@ Engineering roles:
 - Open roles live on a Notion page that requires JavaScript - no listings
   captured this session `[title]`.
   https://gowindmill.com/careers
+
+## Added targets - Software Mansion and Mistral (Europe) (mined 2026-12-07)
+
+Software Mansion (Kraków, Poland - https://swmansion.com/careers):
+
+- Makers of React Native Reanimated, Gesture Handler, Skia, Screens, WebRTC;
+  442 employees.
+- Software Engineer (STAFF) - Kraków - 27-35K PLN/month B2B or 21.6-28K
+  employment `[text]` At least one of React, React Native, Node.js, Python;
+  native iOS/Android a plus; English and Polish; "engineering mindset and
+  versatility"; hybrid.
+  https://swmansion.com/careers/software-engineer/
+- Project Manager `[title]`; summer internship, recruitment starts in March
+  `[text]`.
+
+Mistral AI (Paris HQ; 900+ employees; 250+ open roles; comp not published on
+the board `[title]` - https://jobs.ashbyhq.com/mistral.ai):
+
+- Amsterdam office - AI Deployment Strategist `[text]` Executive discovery
+  workshops, AI roadmaps, presales through postsales, production delivery
+  with the Applied AI team. Also Enterprise Success Manager, NL `[title]` and
+  Talent Acquisition Specialist `[title]`.
+- Paris - Software Engineer, Frontend `[text]` Full-stack features across the
+  whole product range, modern stack, user-centric design, code quality, works
+  with PMs and designers. Plus Backend, Fullstack, DevEx, Golang (Fleet
+  Delivery, Managed K8s, Sandbox, Serverless Containers, Storage), Inference
+  (Paris/London).
+- Applied AI - Applied AI Engineer (Paris/London/Munich); Applied AI Engineer,
+  Prototyping (Paris/New York/Singapore) `[text]` Rapid production-grade
+  full-stack AI, client-facing, feeds product direction; Forward Deployed
+  Engineer - Cybersecurity (Paris/Montréal); FDE - Defense (Paris); Forward
+  Deployed ML Engineer (Palo Alto, internship Paris).
+- Science - AI Scientist (Paris, Warsaw, Zurich, Palo Alto) `[text]` Frontier
+  LLM methods; reasoning, code, agents; text, image, speech; training and eval
+  tooling. AI Scientist Intern (Paris, Palo Alto); LLM Scientist, AI for
+  Science; Model Behavior Architect, Safety; Research Engineer (Eval
+  Platform, RL Systems, ML, Latency & Throughput, Tokenizer & Protocols,
+  Code Agents Infra Palo Alto, ML Platform Palo Alto).
+- Product - Product Manager (Studio, Vibe, Context, Deployment, Agentic
+  Safety); Design Operations Manager, Paris `[title]` (design-adjacent).
+- Level shape: Mistral interns and the Software Mansion internship are the L1
+  entries; Mistral AI Scientist / Research Engineer and Software Mansion
+  Software Engineer (STAFF) are L3-L4. Polish pay (~6-8K EUR/month) is
+  local-market pricing, not a level signal.
 
 ## Ideal candidate - the intersection of the listings
 

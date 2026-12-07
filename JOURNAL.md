@@ -138,3 +138,7 @@ Append-only. Decisions and why.
 ## 2026-12-07 — Google and Windmill added
 - tasks/002: Google UX roles (8-15 yrs), early-career and AI/ML SWE roles with exact qualifications and comp; Windmill identified (16-person NYC HR-AI SaaS) but its Notion careers page needs JS, so no roles are captured
 - Level note: Google design titles are not the entry surface; SWE II Early Career and UX Engineer are
+
+## 2026-12-07 — Software Mansion and Mistral added
+- tasks/002: Software Mansion (Kraków, 442 people, RN library makers; SWE STAFF 27-35K PLN) and Mistral (Paris HQ, 250+ roles, Amsterdam office; applied AI, FDE, frontend, AI Scientist, PM families)
+- Geography widened to Europe on request; Mistral board read through the public Ashby API (3.7MB JSON parsed with jq, not loaded into context)
