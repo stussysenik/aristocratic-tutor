@@ -140,6 +140,7 @@ Stage ladder (per subskill, the gamification), numbered 1-5 with names:
 Session state (resumable):
 - Keep one line per active session in `LEARNING.md`: topic, level (L1-L3), streak, open holes, next review.
 - On resume: read the last state line first, continue from there, append the new state after each graded exercise.
+- Every exercise turn appends to `LEARNING.md`: exercise ID, question, answer, grade, hole. No exceptions.
 
 Worksheet block:
 

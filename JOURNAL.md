@@ -64,3 +64,6 @@ Append-only. Decisions and why.
 
 ## 2026-12-06 — SKILL: lengths are pace, not coverage
 - Clarified: length parameters shape the batch; breadth and depth stay tracked in the state line
+
+## 2026-12-06 — SKILL: per-turn learning log
+- Every exercise turn must append ID, question, answer, grade, hole to LEARNING.md
