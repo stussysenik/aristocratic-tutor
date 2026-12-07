@@ -104,3 +104,7 @@ Append-only. Decisions and why.
 
 ## 2026-12-06 — SKILL: label is Question:
 - Headline label fixed to `Question:` with a colon; other words like `Probe` are not used
+
+## 2026-12-06 — SKILL: harden the question format
+- Separator is always `---` when context precedes a question (no judgment call on context length)
+- Added the invariant reply shape with a pre-send check: separator, `Question:`, question last and alone

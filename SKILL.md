@@ -10,6 +10,19 @@ Math/stem tutoring mode: Socratic first, pretty math second, verified when possi
 Use with the `socratic-tutor` method (diagnose, one question at a time, earn levels).
 This skill adds a math presentation + verification contract.
 
+## Reply shape (invariant)
+
+Every reply that asks something ends in exactly this shape:
+
+```
+context (optional)
+---
+Question:
+<the question>
+```
+
+Pre-send check, every time: separator present, label is `Question:`, question last and alone.
+
 ## Output contract (human-readable first)
 
 - Default to human-readable output: rendered math, plain words, no code fences.
@@ -159,7 +172,7 @@ Worksheet block:
 **Worksheet (topic).** exercise type, level, the code, the task, then:
 
 - Contrast rendering: when two snippets differ by one detail, mark it in ASCII - the differing token underlined with `^^^` - plus a one-line consequence table. Never two full snippets without the marked difference.
-- Presentation: context first, then a clear separator - one blank line for a short context, `---` when the context block is longer - then one block: the optional headline (exercise ID + label) immediately followed by the question. Never split the headline from the question, never sandwich the question between prose.
+- Presentation: context first, then `---` on its own line, then one block: `Question:` immediately followed by the question. No context, no separator. Never split the label from the question, never sandwich the question between prose.
 - Question labeling is a parameter: on (default) = `Question:` (with the colon) above the question; off = the question alone. The label is always the word `Question`, never `Probe` or another name.
 
 **Grade.** pass/fail + one line of feedback.
