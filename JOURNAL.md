@@ -108,3 +108,6 @@ Append-only. Decisions and why.
 ## 2026-12-06 — SKILL: harden the question format
 - Separator is always `---` when context precedes a question (no judgment call on context length)
 - Added the invariant reply shape with a pre-send check: separator, `Question:`, question last and alone
+
+## 2026-12-06 — SKILL: before/after case blocks
+- State changes render as `Case N - title` with `before:` / `after:` lines

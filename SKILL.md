@@ -172,6 +172,7 @@ Worksheet block:
 **Worksheet (topic).** exercise type, level, the code, the task, then:
 
 - Contrast rendering: when two snippets differ by one detail, mark it in ASCII - the differing token underlined with `^^^` - plus a one-line consequence table. Never two full snippets without the marked difference.
+- Before/after rendering: state changes (file contents, outputs, values) use `Case N - title` blocks with `before:` / `after:` lines, annotated where a token differs.
 - Presentation: context first, then `---` on its own line, then one block: `Question:` immediately followed by the question. No context, no separator. Never split the label from the question, never sandwich the question between prose.
 - Question labeling is a parameter: on (default) = `Question:` (with the colon) above the question; off = the question alone. The label is always the word `Question`, never `Probe` or another name.
 
