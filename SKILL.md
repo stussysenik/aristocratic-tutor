@@ -115,6 +115,7 @@ Session shape:
 - One session = a small batch, default 5 graded exercises, shown as "3/5" progress.
 - Session length is a parameter: short = 3, default = 5, long = 10.
 - Question length is a parameter: short = one-liner, default = one snippet, long = multi-part scenario.
+- Answer length is a parameter: short = pass/fail only, default = pass/fail + one line why, long = why + worked example.
 - Count exercises, not minutes; a session ends early when 3 misses in a row appear.
 - Each session closes with: state line + reading list.
 
