@@ -117,3 +117,6 @@ Append-only. Decisions and why.
 
 ## 2026-12-06 — SKILL: goals and estimates
 - Goals in GOALS.md; roadmaps map milestones to graph nodes; progress = weighted mastery; speed from pass rate with a confidence
+
+## 2026-12-06 — GOALS.md: goal, roadmap, estimates
+- Staff-level web engineer goal with a 5-milestone roadmap and honest low-confidence estimates (4 reps)
