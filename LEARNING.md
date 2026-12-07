@@ -335,3 +335,55 @@ Append-only. One dated line/entry per learning.
 
 - State: frontend/TS-JS · 1 (seen) · streak 0 · open holes: 0 · next review: none
 - Mechanics confirmed: session batch fixed (5), total pool grows as gaps are found; gaps quantified by stage + hole log
+
+## 2026-12-06 — Learning Session: LLM math + representation engineering (start)
+
+- State: llm-math · 1 (seen) · streak 0 · open holes: 0 · next review: none
+- Format under test: worksheet mode applied to LLM internals (attention math, softmax, representations)
+
+- Worksheet llm-1: user didn't know softmax. Guided step 1: dot products -> scores [1, 0]; gave exp values, asked them to finish the division
+
+## 2026-12-06 — Learning Session: Breakdance powermoves (topology + physics)
+
+- State: bboy · 1 (seen) · streak 0 · open holes: 0
+- Caveat: mechanics framing only; exact technique needs a practitioner - don't invent verified specifics
+
+- Added biomechanics to the framing: limb shape changes moment of inertia, joint stacking, load paths
+
+- bboy-1 follow-up: user generalized "all powermoves are hips and legs". Correction: legs generate entry momentum, but flares load arms, headspins balance on head/shoulders, core transfers everything
+
+- tsjs type test: user said noobie, wants to accelerate into web fundamentals. Gave the answer (number | string) and a close variant
+
+- Fundamentals probe 1 (reference semantics): answered "2". Pass - a and b share one object
+- Fundamentals probe 2 queued: var + setTimeout
+
+- Probe 2 (var + setTimeout): answered "1, 2, 3". Fail - var is one shared binding; callbacks run after the loop and all see 3. Close variant queued: same loop with let
+
+- Probe 2 clarification: user asked what the 0 in setTimeout means. Explained: minimum delay, callback queues as a macrotask after the current synchronous code
+
+- Probe 2 variant (let + setTimeout): answered "1,2,3". Fail - let makes a fresh binding per iteration, so it prints 0 1 2. Explained var vs let capture
+
+## 2026-12-06 — Learning Session: git fundamentals (start)
+
+- Parked: tsjs session (pending: 1 + '2' / 1 - '2')
+- State: git · stage 1 (seen) · streak 0 · holes none · due 0
+
+- git-1 clarification: user asked about echo and >. Explained stdout redirection; re-asked status output
+
+- git-1: user asked for before/after annotation of status columns. Showed `M ` (staged) vs ` M` (unstaged); next question: after git add
+
+## 2026-12-06 — Learning Session: music theory (start)
+
+- Parked: git session (pending: Case 4, echo c > f.txt)
+- State: music · stage 1 (seen) · streak 0 · holes none · due 0
+- Want: unicode visuals, classical depth
+
+- music-1: ruler looked awkward; user wants staff lines. Showed 5-line treble staff with line notes E G B D F; asked space above bottom line
+
+## 2026-12-06 — Learning Session: poker theory (start)
+
+- Parked: music session (pending: space above bottom line)
+- State: poker · stage 1 (seen) · streak 0 · holes none · due 0
+- Angle: theory -> real-life decision making
+
+- poker-1: answered "$400" for equity. Hole H-1: equity is a percentage, not dollars. Explained 33% (100 into 300); close variant queued: 100 into 300 pot
