@@ -67,3 +67,7 @@ Append-only. Decisions and why.
 
 ## 2026-12-06 — SKILL: per-turn learning log
 - Every exercise turn must append ID, question, answer, grade, hole to LEARNING.md
+
+## 2026-12-06 — SKILL: executable grading
+- Code exercises are graded by running a check (test or type assertion), exit code quoted; no check, no grade
+- Matt Pocock style type tests make TS exercises compiler-gradable
