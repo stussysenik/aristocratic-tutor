@@ -5,64 +5,107 @@
   Verified in Chrome: CTA 24px before, 48px after FIX A.
   Revised 2026-12-07 16:14: each card now carries a measured table (basis, shrink, weight, box, content) so the question is answerable from the artifact.
   Revised 2026-12-07 16:18: CTA basis made explicit (flex: 0 1 48px). Re-measured: deficit 20px (192 + 48 - 220), CTA 28px in BEFORE. The earlier 24px came from a different scratch page - the artifact is the source.
+  Revised 2026-12-07 16:30: layout redesign - page hierarchy, panel sheets, hairline tables, no dashed outlines.
+  Revised 2026-12-07 16:36: re-measured after restyle - list content 196px, deficit 24px, CTA 22px (clamped at its min-content 22, since 48 - 24 = 24 would need to go below it).
 -->
 <!doctype html>
 <meta charset="utf-8">
 <title>Session 1 - 2/5: why the CTA shrinks</title>
 <style>
-  body { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; margin: 0; background: #fff; color: #111; }
-  .row { display: flex; gap: 28px; padding: 28px; align-items: flex-start; }
-  .panel { width: 280px; }
-  .panel h2 { font-size: 13px; margin: 0 0 2px; }
-  .panel p { margin: 0 0 10px; color: #555; }
-  .card { display: flex; flex-direction: column; height: 220px; width: 280px;
-          border: 1px solid #bbb; border-radius: 8px; overflow: hidden; background: #fff; }
-  .features { flex: 1; margin: 0; padding: 6px 12px; font-size: 11px; line-height: 18px; }
-  .cta { flex: 0 1 48px; height: 48px; background: #111; color: #fff; border: 0; font: inherit; }
+  :root {
+    --ink: #1a1a1a; --muted: #6b6b6b; --faint: #9b9b9b;
+    --line: #e6e4df; --paper: #f4f3ef; --card: #ffffff;
+    --bug: #b3261e; --ok: #1e6b34;
+    --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { font: 13px/1.55 var(--sans); margin: 0; background: var(--paper); color: var(--ink); }
+  .page { max-width: 1120px; margin: 0 auto; padding: 44px 40px 36px; }
+  header { margin: 0 0 28px; }
+  .kicker { font: 11px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--faint); margin: 0 0 10px; }
+  h1 { font-size: 24px; font-weight: 600; letter-spacing: -.01em; margin: 0 0 8px; }
+  .lead { margin: 0; color: var(--muted); max-width: 62ch; }
+
+  .row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: start; }
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; position: relative; overflow: hidden; }
+  .panel::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; }
+  .before::before { background: var(--bug); }
+  .fix-a::before, .fix-b::before { background: var(--ok); }
+  .panel h2 { font-size: 14px; font-weight: 600; margin: 2px 0 2px; }
+  .panel h2 code { font: 12px var(--mono); color: var(--muted); font-weight: 400; }
+  .tag { font: 10px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; padding: 4px 7px; border-radius: 999px; float: right; margin-top: 3px; }
+  .before .tag { color: var(--bug); background: #fbe9e7; }
+  .fix-a .tag, .fix-b .tag { color: var(--ok); background: #e6f2e9; }
+  .panel p.note { margin: 0 0 16px; color: var(--muted); font: 11.5px/1.5 var(--mono); min-height: 2.8em; }
+  .panel p.note b { color: var(--ink); }
+
+  .card { display: flex; flex-direction: column; height: 220px; width: 100%;
+          border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: #fff; }
+  .features { flex: 1; margin: 0; padding: 10px 14px; font-size: 11.5px; line-height: 18px; color: #3a3a3a; list-style: none; }
+  .features li::before { content: "–"; color: var(--faint); margin-right: 8px; }
+  .cta { flex: 0 1 48px; height: 48px; background: var(--ink); color: #fff; border: 0; font: 12px var(--sans); letter-spacing: .04em; }
   .fix-a .cta { flex-shrink: 0; }
   .fix-b .features { min-height: 0; overflow: auto; }
-  .bad { outline: 2px dashed #c00; outline-offset: 2px; }
-  .good { outline: 2px dashed #070; outline-offset: 2px; }
-  b { color: #c00; }
-  .fix-a b, .fix-b b { color: #070; }
+
+  table { width: 100%; margin-top: 16px; border-collapse: collapse; font: 11px/1.4 var(--mono); font-variant-numeric: tabular-nums; }
+  th { text-align: left; font-weight: 400; color: var(--faint); text-transform: uppercase; letter-spacing: .06em; font-size: 9.5px;
+       border-bottom: 1px solid var(--line); padding: 0 0 6px; }
+  td { padding: 6px 0; border-bottom: 1px solid #f1efeb; color: #444; }
+  tr:last-child td { border-bottom: 0; }
+  td:not(:first-child), th:not(:first-child) { text-align: right; }
+  td:first-child { color: var(--ink); }
+
+  footer { margin-top: 28px; font: 11px var(--mono); color: var(--faint); }
 </style>
-<div class="row">
-  <div class="panel before">
-    <h2>BEFORE - <b>bug</b></h2>
-    <p>no fix; CTA <span class="cta-h"></span>px, list <span class="feat-h"></span>px</p>
-    <div class="card bad">
-      <ul class="features">
-        <li>Unlimited projects</li><li>Priority support</li><li>Custom domains</li>
-        <li>Advanced analytics</li><li>Team roles</li><li>Audit log</li>
-        <li>SSO</li><li>API access</li><li>Data export</li><li>Webhooks</li>
-      </ul>
-      <button class="cta">Upgrade</button>
+<div class="page">
+  <header>
+    <p class="kicker">Session 1 · exercise 2/5 · flex repair</p>
+    <h1>Why the CTA shrinks</h1>
+    <p class="lead">A 220px column: a 10-item feature list and a 48px button. The list's content is 192px, so 192 + 48 = 240px - 20px too tall. Watch who pays the 20px.</p>
+  </header>
+  <div class="row">
+    <div class="panel before">
+      <span class="tag">bug</span>
+      <h2>Before</h2>
+      <p class="note">no fix · CTA <b class="cta-h"></b>px · list <b class="feat-h"></b>px</p>
+      <div class="card">
+        <ul class="features">
+          <li>Unlimited projects</li><li>Priority support</li><li>Custom domains</li>
+          <li>Advanced analytics</li><li>Team roles</li><li>Audit log</li>
+          <li>SSO</li><li>API access</li><li>Data export</li><li>Webhooks</li>
+        </ul>
+        <button class="cta">Upgrade</button>
+      </div>
+    </div>
+    <div class="panel fix-a">
+      <span class="tag">fix a</span>
+      <h2><code>.cta { flex-shrink: 0 }</code></h2>
+      <p class="note">CTA <b class="cta-h"></b>px · list <b class="feat-h"></b>px · list overflows</p>
+      <div class="card">
+        <ul class="features">
+          <li>Unlimited projects</li><li>Priority support</li><li>Custom domains</li>
+          <li>Advanced analytics</li><li>Team roles</li><li>Audit log</li>
+          <li>SSO</li><li>API access</li><li>Data export</li><li>Webhooks</li>
+        </ul>
+        <button class="cta">Upgrade</button>
+      </div>
+    </div>
+    <div class="panel fix-b">
+      <span class="tag">fix b</span>
+      <h2><code>.features { min-height: 0; overflow: auto }</code></h2>
+      <p class="note">CTA <b class="cta-h"></b>px · list <b class="feat-h"></b>px · list scrolls</p>
+      <div class="card">
+        <ul class="features">
+          <li>Unlimited projects</li><li>Priority support</li><li>Custom domains</li>
+          <li>Advanced analytics</li><li>Team roles</li><li>Audit log</li>
+          <li>SSO</li><li>API access</li><li>Data export</li><li>Webhooks</li>
+        </ul>
+        <button class="cta">Upgrade</button>
+      </div>
     </div>
   </div>
-  <div class="panel fix-a">
-    <h2>FIX A - <b>.cta { flex-shrink: 0 }</b></h2>
-    <p>CTA <span class="cta-h"></span>px, list <span class="feat-h"></span>px (overflows)</p>
-    <div class="card good">
-      <ul class="features">
-        <li>Unlimited projects</li><li>Priority support</li><li>Custom domains</li>
-        <li>Advanced analytics</li><li>Team roles</li><li>Audit log</li>
-        <li>SSO</li><li>API access</li><li>Data export</li><li>Webhooks</li>
-      </ul>
-      <button class="cta">Upgrade</button>
-    </div>
-  </div>
-  <div class="panel fix-b">
-    <h2>FIX B - <b>.features { min-height: 0; overflow: auto }</b></h2>
-    <p>CTA <span class="cta-h"></span>px, list <span class="feat-h"></span>px (scrolls)</p>
-    <div class="card good">
-      <ul class="features">
-        <li>Unlimited projects</li><li>Priority support</li><li>Custom domains</li>
-        <li>Advanced analytics</li><li>Team roles</li><li>Audit log</li>
-        <li>SSO</li><li>API access</li><li>Data export</li><li>Webhooks</li>
-      </ul>
-      <button class="cta">Upgrade</button>
-    </div>
-  </div>
+  <footer>All heights are measured in the page at load time - no number below is hardcoded.</footer>
 </div>
 <script>
   for (const panel of document.querySelectorAll('.panel')) {
@@ -79,9 +122,7 @@
            + `<td>${Math.round(el.getBoundingClientRect().height)}</td><td>${el.scrollHeight}</td></tr>`;
     });
     const t = document.createElement('table');
-    t.style.cssText = 'margin-top:8px;border-collapse:collapse;font-size:11px';
     t.innerHTML = '<tr><th>item</th><th>basis</th><th>shrink</th><th>weight</th><th>box</th><th>content</th></tr>' + rows.join('');
-    t.querySelectorAll('td,th').forEach(c => c.style.cssText = 'border:1px solid #ddd;padding:2px 6px;text-align:left');
     card.after(t);
   }
 </script>

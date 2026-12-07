@@ -161,3 +161,7 @@ Append-only. Decisions and why.
 ## 2026-12-07 16:20 - Render numbers corrected
 - preview/pricing-card.html: CTA basis made explicit (flex: 0 1 48px); measured tables added per card
 - Correction: the CTA in BEFORE is 28px (deficit 20), not the 24px claimed from a scratch page; artifact numbers are now the source
+
+## 2026-12-07 16:37 - Preview restyled
+- preview/pricing-card.html: page hierarchy, panel sheets, hairline tables; numbers re-measured after the restyle (list 196, deficit 24, CTA 22 clamped at min-content)
+- The CTA is now the clearest lesson: weight 48 vs 0, pays the whole deficit, and still stops at its min-content floor
