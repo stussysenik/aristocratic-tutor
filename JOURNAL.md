@@ -88,3 +88,6 @@ Append-only. Decisions and why.
 
 ## 2026-12-06 — SKILL: single command list
 - Merged the worksheet commands into the one global commands section
+
+## 2026-12-06 — SKILL: slip vs hole
+- One-off careless misses get an immediate retry without logging a hole; repeated or systematic misses do log one

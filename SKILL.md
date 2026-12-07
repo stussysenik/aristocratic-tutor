@@ -69,6 +69,7 @@ Exercise types:
 Method:
 1. Retrieval first: ask before explaining; never put the answer inside a question.
 2. One exercise at a time; grade immediately (pass/fail + one line why).
+   Slip vs hole: a one-off careless miss gets one immediate retry, no hole; a repeated or systematic miss logs a hole.
    Grade code exercises by execution, not opinion: each exercise ships with a check (a test, or a type assertion such as `expectTypeOf`/`tsd` for TS). Grade = the check's exit code; quote it. No check, no grade - write the check first.
 3. Desirable difficulty: start with 1 hole, add holes as accuracy rises.
 4. Interleave: mix an old exercise into each new topic (spaced review).
