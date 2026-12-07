@@ -127,6 +127,13 @@ Reading list (per session):
 - Tag each item: [quick] skim, [working] practice, [staff] deep/advanced.
 - Same rules as primer mode: ordered, one line why, n is a ceiling.
 
+Topic graph (how gaps propagate):
+- Nodes = subskills; edges = prerequisites (`node: dep1, dep2` means the node needs those first).
+- Each hole adds weight 1 to its node; half of that propagates to each prerequisite (a closure miss also weighs scope).
+- Next exercise = highest-weight node whose prerequisites are stage 3+; ties go to the oldest due hole.
+- Weight halves on each clean pass and retires at zero.
+- The graph lives in `LEARNING.md` as an edge list, one line per node.
+
 Stage ladder (per subskill, the gamification), numbered 1-5 with names:
 1. Seen - you have met it
 2. Recognize - you can pick the right answer from options
