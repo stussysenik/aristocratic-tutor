@@ -85,3 +85,6 @@ Append-only. Decisions and why.
 ## 2026-12-06 — SKILL: one ladder
 - Removed the parallel L1-L3 worksheet levels; aids now derive from the 1-5 stage ladder
 - Removed the duplicate selection rule; the topic graph is the single source
+
+## 2026-12-06 — SKILL: single command list
+- Merged the worksheet commands into the one global commands section

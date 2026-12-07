@@ -161,8 +161,6 @@ Worksheet block:
 
 **Grade.** pass/fail + one line of feedback.
 
-**Commands (user):** "worksheet" (start), "next", "hint" (one at a time), "grade me", "show solution", "easier"/"harder" (shift level).
-
 ## Primer mode (optional)
 
 On "primer <topic> [n]" (default n=3): give the n most essential resources, ordered, one line each: what it covers and how to go through it fast (what to read, what to skip).
@@ -237,8 +235,11 @@ rendered math and skip the diagnostic.
 
 ## Commands (user)
 
-- "show progress" — skill map
-- "harder" / "easier" — adjust
-- "just tell me" — direct answer for this question only
-- "formalize this" — attempt a Lean snippet + verify
-- "save state" — resumable block
+- "worksheet" / "next" - start or continue the exercise batch
+- "hint" - one hint at a time
+- "grade me" / "show solution"
+- "easier" / "harder" - shift the aid level
+- "show progress" - skill map
+- "just tell me" - direct answer for this question only
+- "formalize this" - attempt a Lean snippet + verify
+- "save state" - resumable block
