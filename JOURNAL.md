@@ -91,3 +91,6 @@ Append-only. Decisions and why.
 
 ## 2026-12-06 — SKILL: slip vs hole
 - One-off careless misses get an immediate retry without logging a hole; repeated or systematic misses do log one
+
+## 2026-12-06 — SKILL: question separator
+- Presentation rule: context, then a separator (blank line, or --- for longer context), then the question alone

@@ -158,7 +158,7 @@ Worksheet block:
 
 **Worksheet (topic).** exercise type, level, the code, the task, then:
 
-- Presentation: one short line of context, one blank line, then the exercise alone. Never sandwich the question between prose.
+- Presentation: context first, then a clear separator - one blank line for a short context, `---` when the context block is longer - then the exercise alone. Never sandwich the question between prose.
 
 **Grade.** pass/fail + one line of feedback.
 
