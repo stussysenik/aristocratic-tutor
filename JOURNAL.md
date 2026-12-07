@@ -142,3 +142,7 @@ Append-only. Decisions and why.
 ## 2026-12-07 — Software Mansion and Mistral added
 - tasks/002: Software Mansion (Kraków, 442 people, RN library makers; SWE STAFF 27-35K PLN) and Mistral (Paris HQ, 250+ roles, Amsterdam office; applied AI, FDE, frontend, AI Scientist, PM families)
 - Geography widened to Europe on request; Mistral board read through the public Ashby API (3.7MB JSON parsed with jq, not loaded into context)
+
+## 2026-12-07 - Card mechanism
+- cards/: one card per graded exercise (pass or fail), indexed in cards/index.md; first card is grid-1
+- Trust chain kept: card -> exercise ID -> check output in LEARNING.md
