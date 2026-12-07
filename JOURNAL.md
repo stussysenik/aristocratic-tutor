@@ -71,3 +71,7 @@ Append-only. Decisions and why.
 ## 2026-12-06 — SKILL: executable grading
 - Code exercises are graded by running a check (test or type assertion), exit code quoted; no check, no grade
 - Matt Pocock style type tests make TS exercises compiler-gradable
+
+## 2026-12-06 — SKILL: state schema and trust chain
+- Fixed state-line schema with hole IDs (H-n), doubling due intervals, retirement after 2 clean passes
+- Trust chain: card -> hole ID -> exercise ID -> check output; Anki exports only verified grades

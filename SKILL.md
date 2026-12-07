@@ -139,7 +139,11 @@ Stage ladder (per subskill, the gamification), numbered 1-5 with names:
 - No points, no badges: the visible stage is the reward.
 
 Session state (resumable):
-- Keep one line per active session in `LEARNING.md`: topic, level (L1-L3), streak, open holes, next review.
+- Keep one state line per active session in `LEARNING.md`, fixed schema:
+  `State: <topic> · stage <n> (<name>) · streak <n> · holes <H-n,...> · due <n>`
+- Hole IDs: `H-<n>`, never reused. Each hole keeps: what was believed, the contradiction, the exercise that exposed it, due session.
+- Due queue: a new hole is due next session; each clean re-test doubles the interval; two clean passes retire it.
+- Trust chain: card -> hole ID -> exercise ID -> check output. Anki cards are exported only from verified grades.
 - On resume: read the last state line first, continue from there, append the new state after each graded exercise.
 - Every exercise turn appends to `LEARNING.md`: exercise ID, question, answer, grade, hole. No exceptions.
 
