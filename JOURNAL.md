@@ -12,3 +12,49 @@ Append-only. Decisions and why.
 
 ## 2026-12-06 — Reply label preference
 - User prefers `Next` over `Fork` in replies for this session
+
+## 2026-12-06 — Concept note: words as numbers
+- Recorded the vector/averaging concept in LEARNING.md at user request
+
+## 2026-12-06 — Concept notes: latent space and loop rationale
+- Recorded the latent-space map concept and the loop research outcome in LEARNING.md at user request
+
+## 2026-12-06 — README: learning loop goal
+- Rewrote README.md around the learning loop: learn, log, remember, review, one-click deck
+- Links the anki-zero-to-hero companion repo
+
+## 2026-12-06 — SKILL: interactive worksheet mode
+- Added coding worksheet mode to SKILL.md: occlusion/fill-in, predict, trace, repair, build
+- Method: retrieval first, immediate grading, desirable difficulty, interleaved review, hole logging
+
+## 2026-12-06 — SKILL: evidence-based methods and fading levels
+- Added method vocabulary (retrieval, spacing, interleaving, generation, elaboration, contrasting cases, worked-example fading, error spotting, chunking, pretesting)
+- Added worksheet levels L1-L3 with a fade rule (training wheels coming off one aid at a time)
+
+## 2026-12-06 — SKILL: question formats and session state
+- Added question-format catalog (14 formats) and a resumable session-state line
+- Recorded the learning-methods vocabulary as a concept in LEARNING.md
+
+## 2026-12-06 — SKILL: adaptive selection rule
+- Added: next exercise = oldest open hole first, else interleave old topic with current
+
+## 2026-12-06 — SKILL: optional primer mode
+- Added "primer <topic> [n]" mode: n essential resources (default 3), ordered, with how to go through each fast
+
+## 2026-12-06 — SKILL: dosed re-testing
+- Re-discovery loop capped: one re-test per session, growing intervals, retired after 2 clean passes
+
+## 2026-12-06 — SKILL: session shape and reading lists
+- Session = 5 graded exercises by default, counted ("3/5"), early stop after 3 misses in a row
+- Each session closes with a reading list: general + hole-specific items, tagged [quick]/[working]/[staff]
+
+## 2026-12-06 — SKILL: stage ladder
+- Added per-subskill stage ladder S0-S4 (unseen, recognize, produce with aids, solo, explain back)
+- State line shows the stage; stage up after 2 clean passes, down after 2 misses; no points or badges
+
+## 2026-12-06 — SKILL: numbered stage ladder and exercise IDs
+- Replaced S0-S4 with a numbered 1-5 ladder with names (Seen, Recognize, Guided, Solo, Teach)
+- Added exercise IDs <topic>-<n>, cited in log and state line
+
+## 2026-12-06 — SKILL: exercise presentation spacing
+- Exercise layout: one context line, blank line, exercise alone; no prose around the question

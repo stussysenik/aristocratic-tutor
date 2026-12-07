@@ -203,3 +203,135 @@ Append-only. One dated line/entry per learning.
 - Status: switched subskill after user feedback
 - Holes:
   - User felt disabled-button drill was not productive; switch to Motion & interaction
+
+## 2026-12-06 — Learning Session: Looped Transformers (resume)
+
+- Status: resumed looper session after label detour
+- Holes:
+  - Re-asked: when you read a hard sentence twice, what can change the second time?
+
+- Turn 24: user said looping = going deeper for next-token prediction. Direction correct: more compute per token, same parameters. Next probe: what the first pass gives the second
+
+- Turn 25: user said second pass predicts next words/sentences. Correction: intermediate passes emit nothing; they refine the same sentence's meanings. Only the last pass predicts the next token. Next probe: what could push "it" to change its guess
+
+- Turn 26: user lost on trophy example. Re-explain from scratch with the full sentence, then one yes/no probe
+
+- Turn 27: user probed whether meaning is engineering. Answer: the sentence is the test, the mechanism is the subject. Next probe: how "it" gets information from "trophy" (attention)
+
+- Turn 28: user wants a concrete defined scenario instead of holding one in their head. Gave a toy 2-number example and asked one probe
+
+- Turn 28: user wants a fixed, defined scenario. Gave one: toy vectors for trophy/suitcase/it, pass 1 leans suitcase, pass 2 flips to trophy. Next probe: which words must connect first for the flip
+
+- Turn 28: user wants a defined example with concrete numbers. Provided toy 2-number vectors for trophy/suitcase/it, pass 1 leans suitcase, pass 2 flips to trophy. Next probe: what pass 2 has that pass 1 didn't
+
+- Turn 29: user wants a fixed scenario with numbers. Gave hop-chain scenario: it -> big -> trophy, one layer = one hop. Next probe: how many hops from "it" to "trophy"
+
+- Turn 29: user wants a fully defined scenario. Fixed it: same sentence, score table for "it" after pass 1 (suitcase 0.6, trophy 0.4) and pass 2 (trophy 0.7, suitcase 0.3). Next probe: what makes the score flip
+
+- Turn 30: user said they don't understand the "conventional math". Reset to the dumbest version: word = two numbers, mixing = averaging, worked one average by hand. Next probe: which word the first number moved away from
+
+## 2026-12-06 — Concept: words as numbers
+
+- A word is a list of numbers (a vector). With 2 numbers: [a, b]
+- Mixing two words = averaging their numbers, one position at a time
+- Example: [0.5, 0.5] mixed with [0, 1] -> [(0.5+0)/2, (0.5+1)/2] = [0.25, 0.75]
+- Averaging pulls a word toward the other word's numbers
+
+- Turn 31: user answered "0.5 or how to do it" for averaging [1,0] and [0,1]. Confirmed [0.5, 0.5], showed per-position averaging. Next probe: average [0.25, 0.75] with [1, 0]
+
+- Turn 32: user knows the arithmetic but not what it means for the words. Explained: each number is a coordinate (how trophy-like, how suitcase-like); averaging = blending, moving halfway. Next probe: what "it" gains and loses after blending with suitcase
+
+- Turn 33: user asked for an ASCII map of latent space. Drew the 2-number toy map with trophy, suitcase, and "it" at start/pass1/pass2. Next probe: which word "it" is closer to after pass 2
+
+- Turn 33: drew the 2D toy latent map (trophy top-left, suitcase bottom-right, it start/pass1/pass2). Noted real models use thousands of dimensions. Next probe: after pass 2, closer to trophy or suitcase
+
+## 2026-12-06 — Concept: latent space map
+
+- A word = a point in space; each number = how much it "looks like" something
+- Our toy: 2 numbers (trophy-ness, suitcase-ness); real models: thousands of numbers
+- A layer moves the points (each word blends with the words it looks at)
+- A loop = run the same move again
+- Map: T top-left, S bottom-right; "it" starts center, pass 1 drifts toward S, pass 2 drifts back toward T
+
+## 2026-12-06 — Concept: why loop, research outcome
+
+- Looping = more compute depth with the same parameters (same layers, run twice)
+- Each pass refines the guess: pass 1 gives a rough reading, pass 2 corrects it using what pass 1 found
+- Research outcome: looped models match or beat deeper non-looped models with far fewer parameters; biggest gains on tasks that need several steps (multi-hop reasoning, algorithmic tasks, hard pronoun cases)
+- Not magic: on easy inputs extra passes barely help; the gain is on hard multi-step ones
+- Caveat: extra passes cost time and compute, so loops are usually trained to stop when the answer stops changing
+
+## 2026-12-06 — Learning Session: Frontend Interview Prep (switch)
+
+- Status: switched from looped transformers to frontend interview prep
+- Scope: React bread-and-butter, Frontend Interview Handbook, LeetCode-style JS, frontend fundamentals
+- Last looper state: latent-space map explained, loop rationale recorded (see concept entries above)
+- Next: start with the React render model
+
+- Resources for this track: bfe.dev, greatfrontend (plus Frontend Interview Handbook, LeetCode-style JS)
+
+- Turn 34 (frontend): user said setCount updates the hook/variable and the click handler. Partly right: it schedules a re-render; the current handler's variable does NOT change. Next probe: what is count right after setCount(5) in the same handler
+
+- Turn 35 (frontend): user insisted count is updated by setCount. Explained with concrete snippet: handler logs old value; next render gets new value. Next probe: setCount(count+1) twice in one handler
+
+- Turn 36 (frontend): user said console.log prints 1. Corrected: prints 0 (snapshot closure). Next probe: setCount(count+1) twice in one handler from 0
+
+- Turn 37 (frontend): user reframed as UI = f(state), setCount makes the change. Confirmed model; re-asked double setCount probe (both lines read the same 0)
+
+- Turn 38 (frontend): user said updater form twice gives 2. Correct: updaters run at apply time in order. Next topic probe: why list items need keys
+
+- Turn 39 (frontend): user said key is the iterator/id for traversal. Refined: key = identity across renders, used to match old and new list items. Next probe: index keys + insert at top
+
+- Turn 40 (frontend): user described inserting an item; asked topic count. Summarized track so far; re-asked the index-key input probe
+
+## 2026-12-06 — Target roles and topic plan (frontend)
+
+- Targets: Notion, Software Mansion, similar; roles: inference engineer, FDE, software growth, product designer
+- Plan (priority order):
+  1. React render model: snapshots, batching, updater functions (done)
+  2. Keys/lists and identity (done)
+  3. Hooks: useEffect deps/cleanup/races, useMemo/useCallback, useRef
+  4. Controlled vs uncontrolled inputs, forms
+  5. Composition: compound components, context, reducers
+  6. Performance: memo, virtualization, re-render profiling, transitions
+  7. JS bread-and-butter: debounce/throttle, promises, deep clone, LRU, event emitter
+  8. Frontend system design: autocomplete, infinite scroll, optimistic UI, undo
+  9. Browser fundamentals + accessibility states
+- Note: product designer angle covered by design-engineering track (disabled states, errors)
+
+## 2026-12-06 — Anki substrate connection
+
+- Found repo: stussysenik/anki-zero-to-hero (public, 2026-12-06) - LLM-powered Anki deck generator
+- Pipeline: prompt.md + topic -> build_{topic}.py (genanki) -> {Topic}_Z2H.apkg
+- Plan: shape session notes into card-ready Q/A pairs so a deck can be generated later
+
+- Turn 41 (frontend): user said "after one second" for the interval effect. Corrected: effect runs after first render; interval fires every second; no cleanup here = leak. Next probe: what the effect should return
+
+- Turn 42 (frontend): user said "return callback... idk". Showed the cleanup: return () => clearInterval(id). Next probe: cleanup timing with [userId] deps
+
+## 2026-12-06 — Concept: learning methods vocabulary
+
+- Retrieval practice: pull from memory instead of rereading
+- Spaced repetition: revisit at growing intervals
+- Interleaving: mix topics instead of blocking one
+- Generation effect: produce the answer, don't read it
+- Elaboration: explain why each step is valid
+- Contrasting cases: compare a near-miss with the correct one
+- Worked example then faded guidance: study one, then solve with fewer aids
+- Error spotting: find planted bugs; trains pattern matching
+- Chunking: group small facts into bigger units
+- Pretesting: guess first; wrong guesses still prime
+
+- Question formats added to SKILL.md: multiple choice, true/false+justify, fill-in, predict output, trace table, spot the bug, contrast, explain back, counterexample, what-breaks-if, order steps, match pairs, free recall, mini build
+- Session state line per active session: topic, level, streak, open holes, next review
+
+- Worksheet 1 (useEffect cleanup, L1): user answered "setCount?" for hole 1, unsure hole 2. Grade: fail. Hole: confuses useState setter with timer cleanup. Hint given: what stops a setInterval timer; what should restart the effect
+
+- User asked for adaptive level up/down and dynamic test selection. Confirmed: fade rule (3 passes up, 2 misses down) + selection rule added: oldest open hole first, interleaved with current topic
+
+- Worksheet 1 follow-up: user said "i don't know" for the timer-cancel function. Explained clearInterval(id) (pair: setInterval/clearInterval, setTimeout/clearTimeout). Re-test queued: clearTimeout variant
+
+## 2026-12-06 — Learning Session: TypeScript/JavaScript (start)
+
+- State: frontend/TS-JS · 1 (seen) · streak 0 · open holes: 0 · next review: none
+- Mechanics confirmed: session batch fixed (5), total pool grows as gaps are found; gaps quantified by stage + hole log

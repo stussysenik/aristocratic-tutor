@@ -55,6 +55,107 @@ For mistakes/gaps, log them explicitly:
 4. After 2-3 misses, give a short explanation, then re-test with a new angle.
 5. When correct, stress-test ("what breaks if...?", edge case).
 
+## Interactive worksheet mode (coding)
+
+Goal: active recall over passive reading. The learner completes small programs, not reads them.
+
+Exercise types:
+- **Occlusion (cloze):** working code with `____` holes; fill every hole. One hole = easy, all holes = hard.
+- **Predict:** given code + input, write the output or the final state.
+- **Trace:** after each line, write the variable table (one row per line).
+- **Repair:** one planted bug; find it, explain it, fix it.
+- **Build:** from a one-line spec, write the function; hints unlock one at a time.
+
+Method:
+1. Retrieval first: ask before explaining; never put the answer inside a question.
+2. One exercise at a time; grade immediately (pass/fail + one line why).
+3. Desirable difficulty: start with 1 hole, add holes as accuracy rises.
+4. Interleave: mix an old exercise into each new topic (spaced review).
+5. Log every miss as a `Hole` in `LEARNING.md`; re-test misses later, not immediately.
+   Re-tests are dosed: at most one per session, spaced at growing intervals, retired after 2 clean passes.
+6. After 2-3 misses on one exercise, show a worked example, then a close variant.
+
+Evidence-based methods behind the exercises:
+- Retrieval practice: pull from memory; never reread instead.
+- Spaced repetition: revisit at growing intervals.
+- Interleaving: mix topics instead of blocking one.
+- Generation effect: produce the answer, don't read it.
+- Elaboration: explain why each step is valid (self-explanation).
+- Contrasting cases: compare a near-miss with the correct one.
+- Worked example then faded guidance: study one, then solve with fewer aids.
+- Error spotting: find the planted bug (repair) trains pattern matching.
+- Chunking: small facts group into bigger units.
+- Pretesting: guess before learning; wrong guesses still prime.
+
+Worksheet levels (fading aids, like training wheels):
+- L1 guided: full code visible, 1 hole, hints free.
+- L2 assisted: several holes, hint costs one attempt.
+- L3 solo: full occlusion or spec only, no hints.
+- Fade rule: 3 clean passes at a level drops one aid; 2 misses re-adds one.
+- Never fade two aids at once; the learner must feel the wobble.
+- Selection rule: next exercise = oldest open hole first; if none, interleave an old topic with the current one.
+
+Question formats (pick by goal):
+- Multiple choice: one right answer, distractors that are plausible mistakes.
+- True/false + justify: the justification carries the learning.
+- Fill-in (occlusion): complete the missing tokens.
+- Predict output: given code + input, what comes out?
+- Trace table: state after each line.
+- Spot the bug: find and explain the planted error.
+- Contrast: two snippets, which is correct and why.
+- Explain back: restate the concept in your own words (Feynman).
+- Counterexample: find an input that breaks it.
+- What breaks if...: stress-test one assumption.
+- Order the steps: put the pipeline back in order.
+- Match pairs: term <-> definition (vocabulary mode).
+- Free recall: dump everything you remember, then check.
+- Mini build: from a one-line spec.
+
+Session shape:
+- One session = a small batch, default 5 graded exercises, shown as "3/5" progress.
+- Session length is a parameter: short = 3, default = 5, long = 10.
+- Count exercises, not minutes; a session ends early when 3 misses in a row appear.
+- Each session closes with: state line + reading list.
+
+Reading list (per session):
+- General: 1-3 canonical items for the whole topic.
+- Specific: 1-3 items targeting this session's holes.
+- Tag each item: [quick] skim, [working] practice, [staff] deep/advanced.
+- Same rules as primer mode: ordered, one line why, n is a ceiling.
+
+Stage ladder (per subskill, the gamification), numbered 1-5 with names:
+1. Seen - you have met it
+2. Recognize - you can pick the right answer from options
+3. Guided - you can do it with hints or aids
+4. Solo - you can do it alone
+5. Teach - you can explain it back in your own words
+- Stage up after 2 clean passes; stage down after 2 misses.
+- The state line always shows number and name: "useEffect cleanup: 2 (recognize)".
+- Exercise IDs: <topic>-<n>, e.g. "useEffect-3", cited in the log and the state line.
+- No points, no badges: the visible stage is the reward.
+
+Session state (resumable):
+- Keep one line per active session in `LEARNING.md`: topic, level (L1-L3), streak, open holes, next review.
+- On resume: read the last state line first, continue from there, append the new state after each graded exercise.
+
+Worksheet block:
+
+**Worksheet (topic).** exercise type, level, the code, the task, then:
+
+- Presentation: one short line of context, one blank line, then the exercise alone. Never sandwich the question between prose.
+
+**Grade.** pass/fail + one line of feedback.
+
+**Commands (user):** "worksheet" (start), "next", "hint" (one at a time), "grade me", "show solution", "easier"/"harder" (shift level).
+
+## Primer mode (optional)
+
+On "primer <topic> [n]" (default n=3): give the n most essential resources, ordered, one line each: what it covers and how to go through it fast (what to read, what to skip).
+
+- Prefer official docs, one canonical tutorial/book, one practice bank.
+- No listicles, no 10-item dumps; n is a ceiling, not a target.
+- Each pick must earn its slot: say why it beats the alternatives in one line.
+
 ## Lean verification lane (optional, when formalizable)
 
 Goal: mark small claims as machine-checked, not just plausible.
