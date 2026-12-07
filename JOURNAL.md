@@ -149,3 +149,6 @@ Append-only. Decisions and why.
 
 ## 2026-12-07 - Flexbox miss
 - H-1 logged: shrink weight is flex-shrink x basis, not flex-grow; the zero-basis sibling cannot pay the deficit
+
+## 2026-12-07 - Session 1 pricing card render
+- preview/pricing-card.html + pricing-card.png: the flex-shrink scenario rendered as three real cards (before 24px CTA, fix A flex-shrink:0, fix B min-height:0 scroll) instead of prose; heights measured in-page
