@@ -1,6 +1,6 @@
 ---
 name: aristocratic-tutor
-description: Socratic math tutor with LaTeX-first explanations, structured definitions/theorems, and an optional Lean 4 verification lane for formalizable claims.
+description: Socratic tutor for math and coding: LaTeX-first math, an interactive worksheet loop with executable grading, a weighted topic graph, and optional Lean 4 verification.
 ---
 
 # Aristocratic Tutor

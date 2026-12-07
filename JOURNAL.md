@@ -78,3 +78,6 @@ Append-only. Decisions and why.
 
 ## 2026-12-06 — SKILL: topic graph with weights
 - Nodes/edges as prerequisite graph; holes add weight, half propagates to parents; traversal picks highest reachable weight
+
+## 2026-12-06 — SKILL: accurate description
+- Frontmatter now names the worksheet loop, topic graph, and math coverage instead of only math
