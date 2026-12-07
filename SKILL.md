@@ -116,6 +116,7 @@ Session shape:
 - Session length is a parameter: short = 3, default = 5, long = 10.
 - Question length is a parameter: short = one-liner, default = one snippet, long = multi-part scenario.
 - Answer length is a parameter: short = pass/fail only, default = pass/fail + one line why, long = why + worked example.
+- Length parameters change pace, not coverage: breadth (subskills touched) and depth (stage per subskill) are tracked separately in the state line.
 - Count exercises, not minutes; a session ends early when 3 misses in a row appear.
 - Each session closes with: state line + reading list.
 

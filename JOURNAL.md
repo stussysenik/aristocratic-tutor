@@ -61,3 +61,6 @@ Append-only. Decisions and why.
 
 ## 2026-12-06 — Project rules: git and journal
 - Added AGENTS.md: one commit per change, journal entry before each commit, append-only LEARNING.md
+
+## 2026-12-06 — SKILL: lengths are pace, not coverage
+- Clarified: length parameters shape the batch; breadth and depth stay tracked in the state line
