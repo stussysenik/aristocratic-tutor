@@ -101,3 +101,6 @@ Append-only. Decisions and why.
 ## 2026-12-06 — SKILL: headline stays with question
 - Headline (ID + label) is one block with the question, after the separator
 - Question labeling is a parameter: on by default, off for bare questions
+
+## 2026-12-06 — SKILL: label is Question:
+- Headline label fixed to `Question:` with a colon; other words like `Probe` are not used

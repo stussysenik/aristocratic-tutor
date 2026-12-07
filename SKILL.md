@@ -160,7 +160,7 @@ Worksheet block:
 
 - Contrast rendering: when two snippets differ by one detail, mark it in ASCII - the differing token underlined with `^^^` - plus a one-line consequence table. Never two full snippets without the marked difference.
 - Presentation: context first, then a clear separator - one blank line for a short context, `---` when the context block is longer - then one block: the optional headline (exercise ID + label) immediately followed by the question. Never split the headline from the question, never sandwich the question between prose.
-- Question labeling is a parameter: on (default) = ID + label above the question; off = the question alone.
+- Question labeling is a parameter: on (default) = `Question:` (with the colon) above the question; off = the question alone. The label is always the word `Question`, never `Probe` or another name.
 
 **Grade.** pass/fail + one line of feedback.
 
