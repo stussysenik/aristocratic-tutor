@@ -88,13 +88,12 @@ Evidence-based methods behind the exercises:
 - Chunking: small facts group into bigger units.
 - Pretesting: guess before learning; wrong guesses still prime.
 
-Worksheet levels (fading aids, like training wheels):
-- L1 guided: full code visible, 1 hole, hints free.
-- L2 assisted: several holes, hint costs one attempt.
-- L3 solo: full occlusion or spec only, no hints.
-- Fade rule: 3 clean passes at a level drops one aid; 2 misses re-adds one.
+Aids follow the stage ladder (one scale, no separate levels):
+- Stage 1-2: full code visible, hints free.
+- Stage 3: several holes; a hint costs one attempt.
+- Stage 4-5: full occlusion or spec only, no hints.
 - Never fade two aids at once; the learner must feel the wobble.
-- Selection rule: next exercise = oldest open hole first; if none, interleave an old topic with the current one.
+- Selection: see the topic graph (highest reachable weight, oldest due hole on ties).
 
 Question formats (pick by goal):
 - Multiple choice: one right answer, distractors that are plausible mistakes.
