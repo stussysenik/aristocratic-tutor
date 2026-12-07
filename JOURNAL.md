@@ -94,3 +94,6 @@ Append-only. Decisions and why.
 
 ## 2026-12-06 — SKILL: question separator
 - Presentation rule: context, then a separator (blank line, or --- for longer context), then the question alone
+
+## 2026-12-06 — SKILL: contrast rendering
+- Contrasts are rendered as ASCII diffs with the differing token marked ^^^ and a one-line consequence table

@@ -158,6 +158,7 @@ Worksheet block:
 
 **Worksheet (topic).** exercise type, level, the code, the task, then:
 
+- Contrast rendering: when two snippets differ by one detail, mark it in ASCII - the differing token underlined with `^^^` - plus a one-line consequence table. Never two full snippets without the marked difference.
 - Presentation: context first, then a clear separator - one blank line for a short context, `---` when the context block is longer - then the exercise alone. Never sandwich the question between prose.
 
 **Grade.** pass/fail + one line of feedback.
