@@ -140,6 +140,15 @@ Reading list (per session):
 - Tag each item: [quick] skim, [working] practice, [staff] deep/advanced.
 - Same rules as primer mode: ordered, one line why, n is a ceiling.
 
+Goals & estimates:
+- A goal is one line in `GOALS.md`: `Goal: <title> - <target> by <horizon>`.
+- A roadmap is an ordered milestone list; each milestone names the topic-graph nodes it needs.
+- Progress = weighted mastery: sum of stage/5 x node weight over the goal's nodes, shown as a percent.
+- Learning speed = clean passes / answered reps over the last N reps, read from the log.
+- Reps to next stage = (stages remaining x 2 clean passes) / pass rate.
+- Every estimate carries a confidence: low (<10 reps), medium (<30), high (30+). Never hide it.
+- Update estimates each session; the log is the only source.
+
 Topic graph (how gaps propagate):
 - Nodes = subskills; edges = prerequisites (`node: dep1, dep2` means the node needs those first).
 - Each hole adds weight 1 to its node; half of that propagates to each prerequisite (a closure miss also weighs scope).

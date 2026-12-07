@@ -114,3 +114,6 @@ Append-only. Decisions and why.
 
 ## 2026-12-06 — Task: staff renderer
 - tasks/001-staff-renderer.md: note line -> staff SVG via preview.sh; tests pin pitch -> y position
+
+## 2026-12-06 — SKILL: goals and estimates
+- Goals in GOALS.md; roadmaps map milestones to graph nodes; progress = weighted mastery; speed from pass rate with a confidence
