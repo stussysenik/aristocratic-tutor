@@ -58,3 +58,6 @@ Append-only. Decisions and why.
 
 ## 2026-12-06 — SKILL: exercise presentation spacing
 - Exercise layout: one context line, blank line, exercise alone; no prose around the question
+
+## 2026-12-06 — Project rules: git and journal
+- Added AGENTS.md: one commit per change, journal entry before each commit, append-only LEARNING.md
