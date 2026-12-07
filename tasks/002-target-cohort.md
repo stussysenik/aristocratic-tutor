@@ -50,16 +50,23 @@ requirement below is inferred from a title alone.
 
 ### Forward deployed
 - Perplexity - Applied AI Architect, Perplexity Computer - NYC `[title]`
-  https://www.perplexity.ai/careers
+  https://jobs.ashbyhq.com/Perplexity/4fba58de-a168-4948-9d82-a7d4b38f45f2
 - Notion - Forward Deployed Architect - SF/NYC - $165-205K `[text]`
   5+ yrs services/consulting/solutions architecture; consultative discovery;
   AI-native workflow design; APIs, integrations, data models, permissions;
   adoption and change management; production code not required.
   https://jobs.ashbyhq.com/notion/3e988191-692b-48b7-969f-61c000c1636e
-- Baseten - Forward Deployed Engineer - SF/NYC/Remote - $165-330K `[title]`
-  Also open: Forward Deployed Engineer (Training) - SF/NYC - $200-400K.
-  Python, LLM inference, customer-facing from the aggregator summaries.
-  https://www.baseten.co/careers
+- Baseten - Forward Deployed Engineer - SF/NYC/Remote - $165-330K `[text]`
+  De facto CTO per account; vague goal -> spec, success criteria, PoC,
+  production, monitoring; design evals/benchmarks and close the gaps
+  (inference optimization, post-training, eval rework); first responder to
+  mission-critical failures; build tooling and recipes; ship product fixes
+  from the field. 2+ yrs, Python, ML pipelines, on-call.
+  https://jobs.ashbyhq.com/baseten/84c1801c-1a65-49fb-aaaa-beeafd530e7e
+- Baseten - Forward Deployed Engineer (Training) - SF/NYC - $200-400K `[text]`
+  Same account ownership across inference and post-training, with eval and
+  deployment infrastructure.
+  https://jobs.ashbyhq.com/baseten/11ab2593-6648-4943-ab4a-284fe7e89720
 
 ### Creative director
 No exact Creative Director title is open at the three today. Closest:
@@ -71,7 +78,12 @@ https://www.perplexity.ai/careers - https://www.notion.com/careers - https://www
 
 ### MTS frontier research
 - Perplexity - Member of Technical Staff (AI Researcher) - SF/Palo Alto/
-  London/NYC/Dublin `[title]`
+  London/NYC/Dublin - $220-485K `[text]`
+  Post-train SOTA LLMs (SFT/DPO/GRPO); preference optimization and
+  personalization; turn research into algorithms and experiments that launch
+  models; own data/training/eval pipelines; Megatron/PyTorch frameworks;
+  integrate models into products. 2-6+ yrs; Python/PyTorch, post-training, RL.
+  https://jobs.ashbyhq.com/Perplexity/8fe61c73-0daf-4432-a47d-44714c1ef764
 - Perplexity - Member of Technical Staff (Perplexity Frontier Research) -
   NYC `[title]`
 - Perplexity - Research Fellowship - SF/Palo Alto/NYC - $180-220K `[title]`
@@ -106,7 +118,11 @@ https://www.perplexity.ai/careers - https://www.notion.com/careers - https://www
   1+ yrs or strong internships; full stack; Python or Go plus React/TS; shipped
   evidence; AI products; agents as primary tools.
   https://jobs.ashbyhq.com/Perplexity/daa9120e-94ff-46e0-b4bd-4d2d290cb409
-- Notion - Software Engineer, Early Career (AI) - SF `[title]`
+- Notion - Software Engineer, Early Career (AI) - SF - $130-150K `[text]`
+  0-2 YOE (not new grad); AI product engineering (UX, APIs, retrieval,
+  orchestration, quality), model/systems (latency, cost, safety, serving),
+  or evals; ship one AI improvement and productionize one project;
+  Postgres/MySQL, React/TS/Node.
   https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28
 - Notion - Product Design Intern (Summer 2027) - NYC `[title]`
 - Baseten - Base Labs Fellowship - SF - $18,750/mo `[title]`
