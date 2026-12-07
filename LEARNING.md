@@ -387,3 +387,13 @@ Append-only. One dated line/entry per learning.
 - Angle: theory -> real-life decision making
 
 - poker-1: answered "$400" for equity. Hole H-1: equity is a percentage, not dollars. Explained 33% (100 into 300); close variant queued: 100 into 300 pot
+
+## 2026-12-07 — Learning Cohort: Perplexity/Notion/Baseten target roles (start)
+
+- Evidence: tasks/002-target-cohort.md - exact open SF/NYC listings for the 7 role families, mined 2026-12-07
+- Ideal-candidate spine: browser craft, taste, applied AI, systems, customer translation, research, public evidence
+- Plan: 13 sessions (shared spine then role branches) + session 0 baseline diagnostic
+- State: cohort · stage 1 (seen) · streak 0 · holes none · due 0
+- Session 0 (baseline diagnostic, 5 probes): cssgrid-1, react-1, eval-1, sql-1, softmax-1 (due hole)
+- cssgrid-1 (asked): auto-fit/minmax grid at 700px vs 480px, 3 items - answer pending
+  - Verified in Chrome 2026-12-07: 700px -> `344px 344px`; 480px -> `480px`

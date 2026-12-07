@@ -120,3 +120,8 @@ Append-only. Decisions and why.
 
 ## 2026-12-06 — GOALS.md: goal, roadmap, estimates
 - Staff-level web engineer goal with a 5-milestone roadmap and honest low-confidence estimates (4 reps)
+
+## 2026-12-07 — Target cohort: Perplexity, Notion, Baseten
+- Mined current SF/NYC listings for 7 role families into tasks/002-target-cohort.md; requirements tagged [text] vs [title] so nothing is inferred from a title
+- GOALS.md goal replaced with frontier AI product roles and a 7-track roadmap
+- LEARNING.md: cohort session 0 (baseline diagnostic) started; cssgrid-1 asked; grid widths verified in Chrome
