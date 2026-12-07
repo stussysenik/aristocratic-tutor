@@ -97,3 +97,7 @@ Append-only. Decisions and why.
 
 ## 2026-12-06 — SKILL: contrast rendering
 - Contrasts are rendered as ASCII diffs with the differing token marked ^^^ and a one-line consequence table
+
+## 2026-12-06 — SKILL: headline stays with question
+- Headline (ID + label) is one block with the question, after the separator
+- Question labeling is a parameter: on by default, off for bare questions

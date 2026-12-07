@@ -159,7 +159,8 @@ Worksheet block:
 **Worksheet (topic).** exercise type, level, the code, the task, then:
 
 - Contrast rendering: when two snippets differ by one detail, mark it in ASCII - the differing token underlined with `^^^` - plus a one-line consequence table. Never two full snippets without the marked difference.
-- Presentation: context first, then a clear separator - one blank line for a short context, `---` when the context block is longer - then the exercise alone. Never sandwich the question between prose.
+- Presentation: context first, then a clear separator - one blank line for a short context, `---` when the context block is longer - then one block: the optional headline (exercise ID + label) immediately followed by the question. Never split the headline from the question, never sandwich the question between prose.
+- Question labeling is a parameter: on (default) = ID + label above the question; off = the question alone.
 
 **Grade.** pass/fail + one line of feedback.
 
