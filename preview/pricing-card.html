@@ -3,6 +3,8 @@
   Shows: BEFORE (CTA squashed) / FIX A .cta{flex-shrink:0} / FIX B .features{min-height:0;overflow:auto}.
   Heights are measured in-page by script, never hardcoded.
   Verified in Chrome: CTA 24px before, 48px after FIX A.
+  Revised 2026-12-07 16:14: each card now carries a measured table (basis, shrink, weight, box, content) so the question is answerable from the artifact.
+  Revised 2026-12-07 16:18: CTA basis made explicit (flex: 0 1 48px). Re-measured: deficit 20px (192 + 48 - 220), CTA 28px in BEFORE. The earlier 24px came from a different scratch page - the artifact is the source.
 -->
 <!doctype html>
 <meta charset="utf-8">
@@ -16,7 +18,7 @@
   .card { display: flex; flex-direction: column; height: 220px; width: 280px;
           border: 1px solid #bbb; border-radius: 8px; overflow: hidden; background: #fff; }
   .features { flex: 1; margin: 0; padding: 6px 12px; font-size: 11px; line-height: 18px; }
-  .cta { height: 48px; background: #111; color: #fff; border: 0; font: inherit; }
+  .cta { flex: 0 1 48px; height: 48px; background: #111; color: #fff; border: 0; font: inherit; }
   .fix-a .cta { flex-shrink: 0; }
   .fix-b .features { min-height: 0; overflow: auto; }
   .bad { outline: 2px dashed #c00; outline-offset: 2px; }
@@ -64,9 +66,22 @@
 </div>
 <script>
   for (const panel of document.querySelectorAll('.panel')) {
-    const cta = panel.querySelector('.cta').getBoundingClientRect();
-    const feat = panel.querySelector('.features').getBoundingClientRect();
-    panel.querySelector('.cta-h').textContent = Math.round(cta.height);
-    panel.querySelector('.feat-h').textContent = Math.round(feat.height);
+    const card = panel.querySelector('.card');
+    panel.querySelector('.cta-h').textContent = Math.round(panel.querySelector('.cta').getBoundingClientRect().height);
+    panel.querySelector('.feat-h').textContent = Math.round(panel.querySelector('.features').getBoundingClientRect().height);
+
+    const rows = [...card.children].map(el => {
+      const cs = getComputedStyle(el);
+      const basisPx = parseFloat(cs.flexBasis) || 0;
+      const weight = Math.round(parseFloat(cs.flexShrink) * basisPx);
+      return `<tr><td>${el.className}</td><td>${cs.flexBasis}</td>`
+           + `<td>${cs.flexShrink}</td><td>${weight}</td>`
+           + `<td>${Math.round(el.getBoundingClientRect().height)}</td><td>${el.scrollHeight}</td></tr>`;
+    });
+    const t = document.createElement('table');
+    t.style.cssText = 'margin-top:8px;border-collapse:collapse;font-size:11px';
+    t.innerHTML = '<tr><th>item</th><th>basis</th><th>shrink</th><th>weight</th><th>box</th><th>content</th></tr>' + rows.join('');
+    t.querySelectorAll('td,th').forEach(c => c.style.cssText = 'border:1px solid #ddd;padding:2px 6px;text-align:left');
+    card.after(t);
   }
 </script>

@@ -157,3 +157,7 @@ Append-only. Decisions and why.
 - cards/index.md: saved/topic/grade/hole/check/commit columns; each card file opens with a provenance header
 - preview artifacts self-describe: an HTML comment header names the session, exercise, commit and what was verified
 - Time source: git commit timestamps, never an invented clock time
+
+## 2026-12-07 16:20 - Render numbers corrected
+- preview/pricing-card.html: CTA basis made explicit (flex: 0 1 48px); measured tables added per card
+- Correction: the CTA in BEFORE is 28px (deficit 20), not the 24px claimed from a scratch page; artifact numbers are now the source
