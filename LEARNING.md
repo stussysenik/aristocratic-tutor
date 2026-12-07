@@ -398,5 +398,6 @@ Append-only. One dated line/entry per learning.
 - cssgrid-1 (asked): auto-fit/minmax grid at 700px vs 480px, 3 items - answer pending
   - Verified in Chrome 2026-12-07: 700px -> `344px 344px`; 480px -> `480px`
 - Expanded 2026-12-07: Ramp and Jane Street added; L1-L4 level ladder built on evidence, not credentials
-- level-1 (asked): current evidence inventory (years, shipped, open source, research) and first target level - answer pending
+- Expanded 2026-12-07: Google and Windmill added; Google design roles are 8-15 yrs, so the entry surface there is SWE II Early Career / UX Engineer
+- level-1 still pending (same question: current evidence + first target level)
 - cssgrid-1 still pending

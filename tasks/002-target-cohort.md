@@ -1,9 +1,10 @@
 # Task 002 - Target cohort: Perplexity, Notion, Baseten (SF/NYC)
 
 Mined 2026-12-07 from the companies' own boards (Ashby) and the listings they
-link to. Targets: Perplexity, Notion, Baseten, Ramp, Jane Street. Role families
-requested: design engineer, staff AI/ML, forward deployed, creative director,
-MTS frontier research, product designer, early career AI.
+link to. Targets: Perplexity, Notion, Baseten, Ramp, Jane Street, Google,
+Windmill. Role families requested: design engineer, staff AI/ML, forward
+deployed, creative director, MTS frontier research, product designer, early
+career AI, UX/UI design, software engineering, sales-adjacent.
 
 Marker: `[text]` = requirements read from the posting text; `[title]` = the
 posting exists but only its title, location, or comp was readable. No
@@ -192,6 +193,64 @@ Jane Street (NYC; trading firm, so the role families do not all exist):
   is Front End SWE. Quantitative research/trading roles exist but were not
   captured this session.
 
+## Added target - Google (SF/NYC) (mined 2026-12-07)
+
+Design roles found are all senior+ (8-15 yrs), so they are level references,
+not the entry surface:
+
+- UX Designer, Inception, Terra Nova, DeepMind - Mountain View/SF - 8+ yrs
+  `[text]` Novel devices, GenAI prototyping, motion, brand identity from
+  scratch.
+- UX Designer, Human-Computer Interaction, DeepMind - Mountain View/SF -
+  8+ yrs - $189-274K + 20% bonus `[text]` Human-AI collaboration workflows,
+  ML capabilities and limits, prototypes -> UI components/design systems.
+- Staff UX Designer, Agentic Design and Development - Mountain View/SF -
+  8+ yrs `[text]` Consumer products integrating AI/ML; portfolio; production
+  code a plus; agents, prompts, skills, evals.
+- Staff UX Designer, AI and Creation, Slides - NY - 8+ yrs - $188-274K
+  `[text]` Multimodal AI, shipped GenAI products, prototyping; AI-native
+  workflows, Figma-to-code, agents and reusable skills.
+- Senior Staff UX Designer, AI Search / Ask and Answer - SF/MV/NY - 10+ yrs
+  `[text]`
+- Staff Interaction Designer, Search / Search Ads UI - NY/MV/SF - 8+ yrs
+  `[text]`
+- Staff UX Engineer, Search Design System; UX Engineer, Search Design System
+  - MV/NY/SF - 8+ yrs, 6 in front end - $188-274K `[text]` HTML/CSS/JS,
+  design system, vibe-coding tools.
+
+Engineering roles:
+
+- Software Engineer II, Early Career - multiple incl NY/SF - 1 yr industry
+  `[text]` Bachelor's or equivalent; web/mobile, distributed systems, ML/AI,
+  IR, NLP, security; AI productivity tools.
+- Software Engineer, AI/ML, PhD, Early Career, 2027 Start - multiple incl NY
+  - PhD or equivalent practical experience `[text]` Python/C/C++/Java/JS/Go;
+  ML/AI; distributed training, model architectures, Rust/PyTorch/JAX/TF.
+- Software Engineer III, AI/ML GenAI, Google Cloud - NY - 2 yrs Python/C++
+  plus 1 yr ML infra `[text]` GenAI concepts; the team builds agent evaluation
+  platforms and automated task-verification suites.
+- Software Engineer, Applied AI, Model Quality - NY - 5 yrs - $174-252K
+  `[text]` Human and LLM-powered evals; metrics for grounding, coherence,
+  safety, helpfulness.
+- Software Engineer, AI/ML, Ads Quality - NY - 2 yrs + C++ - $147-210K
+  `[text]`
+- Software Engineer, AI Infrastructure, Core - Austin/NY - 5 yrs Java
+  `[text]` Multi-agent workflows, tool-use orchestration, serving pipelines,
+  evals, observability.
+- Sales-adjacent Google roles exist (Solutions Consultant, Customer Engineer,
+  Account Executive) but were not mined this session.
+
+## Added target - Windmill (gowindmill.com) (mined 2026-12-07)
+
+- AI performance-review SaaS (reviews, 1:1s, onboarding, feedback,
+  calibrations, pulse surveys, an assistant called Windy).
+- 16-person team, Union Square NYC, in-person five days, ships nightly.
+- From the careers page `[text]`: first PR goes to production on day one;
+  engineers talk to customers directly; everyone owns a surface.
+- Open roles live on a Notion page that requires JavaScript - no listings
+  captured this session `[title]`.
+  https://gowindmill.com/careers
+
 ## Ideal candidate - the intersection of the listings
 
 1. Crafts in the browser: semantic HTML, modern CSS, React + TypeScript,
@@ -227,6 +286,9 @@ titles. Comp ranges overlap because companies hire across levels in one req.
 - L4 staff/principal (8+): Notion Staff SWE $299-352K; Ramp Principal PD
   $280-385K; Perplexity AI Researcher $220-485K. Evidence: technical
   direction across teams, or a research agenda.
+- Google runs on years: SWE II Early Career (1 yr), SWE III AI/ML (2 yrs),
+  Staff UX (8+), Senior Staff UX (10+). Its design titles are not the entry
+  surface; early-career SWE and UX Engineer are.
 
 Self-studied equivalent of a PhD - what a lab actually reads:
 - Baseten states it: a PhD or prior Research Scientist title is not required;

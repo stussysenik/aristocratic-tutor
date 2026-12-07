@@ -134,3 +134,7 @@ Append-only. Decisions and why.
 - tasks/002: Ramp roles (design engineer, applied AI fullstack, FDE x2, product design) and Jane Street roles (SWE, front end, low latency, compiler) with exact requirements
 - Added the L1-L4 level ladder: the self-studied PhD equivalent is a reproducible artifact plus public code plus production systems plus math rigor
 - Cohort: added the quantitative-reasoning session; session 0 now includes level calibration
+
+## 2026-12-07 — Google and Windmill added
+- tasks/002: Google UX roles (8-15 yrs), early-career and AI/ML SWE roles with exact qualifications and comp; Windmill identified (16-person NYC HR-AI SaaS) but its Notion careers page needs JS, so no roles are captured
+- Level note: Google design titles are not the entry surface; SWE II Early Career and UX Engineer are
