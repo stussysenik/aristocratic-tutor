@@ -404,3 +404,4 @@ Append-only. One dated line/entry per learning.
 - cssgrid-1 still pending
 - grid-1 (session 1, 1/5): predict auto-fill vs auto-fit column widths (700px container, 8px gap, 2 items). Answer: auto-fill keeps empty tracks, auto-fit collapses them so items expand. Grade: pass on the mechanism; Chrome check 3x228px vs 2x346px. Hole: none.
 - State: css-grid sizing · stage 2 (recognize) · streak 1 · holes none · due 0
+- Correction 2026-12-07 (owner): do not reveal a solution after skipped answers - keep the question open; always show session progress as n/5; when naming a solution, define its terms first
