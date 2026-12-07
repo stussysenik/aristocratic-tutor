@@ -407,3 +407,4 @@ Append-only. One dated line/entry per learning.
 - Correction 2026-12-07 (owner): do not reveal a solution after skipped answers - keep the question open; always show session progress as n/5; when naming a solution, define its terms first
 - 2026-12-07 H-1 (2/5 flex repair, miss): thought the feature list absorbs the overflow -> the CTA pays all 24px because shrink weight = flex-shrink x basis, and features has basis 0%. Re-test: recognize-level MC, due next turn.
 - State: flexbox shrink · stage 1 (seen) · streak 0 · holes H-1 · due 1
+- 2026-12-07 convention: every append-only line and card carries the date; exact times come from git commit timestamps (git is the clock); a revision is a new line marking supersession, never an edit

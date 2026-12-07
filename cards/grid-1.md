@@ -1,5 +1,9 @@
 # grid-1
 
+Saved: 2026-12-07 15:44 (commit 70d59e0) · Source: session 1, grid-1
+Check: Chrome computed `gridTemplateColumns` - `228px 228px 228px` (auto-fill)
+vs `346px 346px 0px` (auto-fit)
+
 Front: Two 700px galleries, 8px gap, 2 items each:
 
 - `.a { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }`

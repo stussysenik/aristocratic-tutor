@@ -152,3 +152,8 @@ Append-only. Decisions and why.
 
 ## 2026-12-07 - Session 1 pricing card render
 - preview/pricing-card.html + pricing-card.png: the flex-shrink scenario rendered as three real cards (before 24px CTA, fix A flex-shrink:0, fix B min-height:0 scroll) instead of prose; heights measured in-page
+
+## 2026-12-07 16:10 - Provenance convention
+- cards/index.md: saved/topic/grade/hole/check/commit columns; each card file opens with a provenance header
+- preview artifacts self-describe: an HTML comment header names the session, exercise, commit and what was verified
+- Time source: git commit timestamps, never an invented clock time
