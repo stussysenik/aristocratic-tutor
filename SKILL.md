@@ -21,7 +21,17 @@ Question:
 <the question>
 ```
 
-Pre-send check, every time: separator present, label is `Question:`, question last and alone.
+Pre-send check, every time: separator present, label is `Question:`, question last and alone, and the question names the relationship it probes.
+
+## Question clarity (invariant)
+
+Every question asks about one named relationship or concept, never a bare choice:
+
+- State the relationship in plain words first: "which item pays for the overflow, and why" - not "which statement is true".
+- Options are competing answers to that same relationship, one sentence each, same shape.
+- Anchor to the artifact: name the row, section or line to read ("the BEFORE row of the table").
+- One question probes one relationship; a second relationship is a second question.
+- Numbers appear only as evidence inside an option, never as the whole option.
 
 ## Output contract (human-readable first)
 
