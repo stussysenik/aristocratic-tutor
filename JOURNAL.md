@@ -190,3 +190,6 @@ Append-only. Decisions and why.
 ## 2026-12-07 17:24 - Grow scenario artifact
 - preview/grow-card.html + .png: session 1, 3/5 - the same 260px card without and with .features{flex-grow:1}; annotated chips, measured table
 - No-grow: list 200, leftover 10 unused. Grow: list 210, leftover 0. CTA stays 48 in both - grow weight is the grow factor alone
+
+## 2026-12-08 - Compaction ceiling
+- AGENTS.md: hard rule - auto-compact at 200k for this model (owner override of the global 180k policy). Trade-off noted: no buffer left for a handoff at the ceiling
