@@ -412,3 +412,5 @@ Append-only. One dated line/entry per learning.
 - State: flexbox shrink · stage 1 (seen) · streak 0 · holes H-1 · due 1
 - 2026-12-07 3/5 flex-grow (MC, artifact preview/grow-card.png): answered B (grow weight = grow factor alone; list 1 vs CTA 0) -> pass. Contrast: shrink weight multiplies by basis, grow weight does not. Hole: none new; H-1 still open.
 - State: flexbox grow · stage 2 (recognize) · streak 1 · holes H-1 · due 1
+- 2026-12-08 4/5 justify-content (MC, same artifact): answered A (flex-grow at 0 discards leftover) -> miss H-2: leftover space is never discarded; grow only lets items claim it, positioning along the main axis is a separate property (default packs at start). Question stays open.
+- State: flexbox adopt/make-familiar · stage 1 (recall) · streak 0 · holes H-1, H-2 · due 1
