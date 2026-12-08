@@ -414,3 +414,4 @@ Append-only. One dated line/entry per learning.
 - State: flexbox grow · stage 2 (recognize) · streak 1 · holes H-1 · due 1
 - 2026-12-08 4/5 justify-content (MC, same artifact): answered A (flex-grow at 0 discards leftover) -> miss H-2: leftover space is never discarded; grow only lets items claim it, positioning along the main axis is a separate property (default packs at start). Question stays open.
 - State: flexbox adopt/make-familiar · stage 1 (recall) · streak 0 · holes H-1, H-2 · due 1
+- 2026-12-08 4/5 retry: answered align-items -> miss (that is the cross-axis property; in a column it moves items left/right, not up/down). 2 of 3 attempts used.
