@@ -193,3 +193,6 @@ Append-only. Decisions and why.
 
 ## 2026-12-08 - Compaction ceiling
 - AGENTS.md: hard rule - auto-compact at 200k for this model (owner override of the global 180k policy). Trade-off noted: no buffer left for a handoff at the ceiling
+
+## 2026-12-08 - Aided grades
+- SKILL.md: pass reached after a definition, hint, or external aid is graded aided, not pass; no streak, no stage-up, hole stays. Owner rule: getting it after reading a definition means it was not known
