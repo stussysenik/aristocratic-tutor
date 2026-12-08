@@ -177,3 +177,7 @@ Append-only. Decisions and why.
 ## 2026-12-07 17:02 - Class annotations in previews
 - preview/pricing-card.html: every rendered region carries a pinned chip with its class (.card, .features, .cta); lead numbers now measured from the BEFORE card (inner 218, not the 220 border box)
 - SKILL.md: markup annotation is now part of the presentation contract
+
+## 2026-12-07 17:12 - Visual scenarios ship as versioned artifacts
+- SKILL.md: every new scenario that can be rendered visually gets an HTML artifact under preview/, a screenshot, and a mention in the reply; each revision is committed
+- Version chain so far for the flex-shrink scenario: a0d76b0 -> 3949aac -> 50ec5c4 -> 6262bd6 -> 462716e

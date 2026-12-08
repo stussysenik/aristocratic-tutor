@@ -194,6 +194,7 @@ Worksheet block:
 - Before/after rendering: state changes (file contents, outputs, values) use `Case N - title` blocks with `before:` / `after:` lines, annotated where a token differs.
 - Presentation: context first, then `---` on its own line, then one block: `Question:` immediately followed by the question. No context, no separator. Never split the label from the question, never sandwich the question between prose.
 - Markup annotation: every rendered region carries its class/selector as a chip pinned to that region, so pixels map to source.
+- Visual scenarios are rendered and listed: whenever a new exercise scenario can be shown visually (layout, DOM, data shape), ship it as an HTML artifact under `preview/`, screenshot it, and name the artifact in the reply. One file per scenario; every revision is committed, so git history keeps the versions.
 - Question labeling is a parameter: on (default) = `Question:` (with the colon) above the question; off = the question alone. The label is always the word `Question`, never `Probe` or another name.
 
 **Grade.** pass/fail + one line of feedback.
