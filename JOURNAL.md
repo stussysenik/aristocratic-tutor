@@ -181,3 +181,8 @@ Append-only. Decisions and why.
 ## 2026-12-07 17:12 - Visual scenarios ship as versioned artifacts
 - SKILL.md: every new scenario that can be rendered visually gets an HTML artifact under preview/, a screenshot, and a mention in the reply; each revision is committed
 - Version chain so far for the flex-shrink scenario: a0d76b0 -> 3949aac -> 50ec5c4 -> 6262bd6 -> 462716e
+
+## 2026-12-07 17:20 - Annotated preview regions
+- preview/pricing-card.html: class chips pinned to each region (.card/.features/.cta); lead numbers now measured from the BEFORE card (inner 218, list 200, overflow 30, CTA 19)
+- SKILL.md: markup annotation is part of the presentation contract
+- Re-measured after annotation: numbers shift with rendering context; the artifact measures itself, so it stays honest - git history keeps each version
