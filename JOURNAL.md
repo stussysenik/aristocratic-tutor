@@ -202,3 +202,7 @@ Append-only. Decisions and why.
 - Rigor contract added: stage-4 exit, teach-back, README per artifact, tests, timed drills from session 5, scored mocks at 15/19, DSA done twice (idea then pace), research claims cite primary sources
 - Owner scope: OCaml excluded (2026-12-08); Jane Street SWE stays a stretch; pace now ~11 weeks at 2 sessions/week
 - GOALS.md roadmap updated; estimates recomputed (progress ~8%, speed 2 of 5 clean passes)
+
+## 2026-12-08 - Curriculum locked, worksheet v1
+- tasks/002-target-cohort.md: curriculum and question set locked v1; revisions append as dated versions, nothing edited in place
+- worksheet/: new self-study question bank - index.md plus session-01.md (5 questions with answers, hole refs); one file per session, questions first, answers after
