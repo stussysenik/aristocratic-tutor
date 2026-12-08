@@ -196,3 +196,9 @@ Append-only. Decisions and why.
 
 ## 2026-12-08 - Aided grades
 - SKILL.md: pass reached after a definition, hint, or external aid is graded aided, not pass; no streak, no stage-up, hole stays. Owner rule: getting it after reading a definition means it was not known
+
+## 2026-12-08 - Stronger curriculum
+- tasks/002-target-cohort.md: appended sessions 15-22 - mock interview loop, DSA x3, system design interview, production craft, sales-adjacent, research critique + second reproduction; sessions 0-14 keep their IDs
+- Rigor contract added: stage-4 exit, teach-back, README per artifact, tests, timed drills from session 5, scored mocks at 15/19, DSA done twice (idea then pace), research claims cite primary sources
+- Owner scope: OCaml excluded (2026-12-08); Jane Street SWE stays a stretch; pace now ~11 weeks at 2 sessions/week
+- GOALS.md roadmap updated; estimates recomputed (progress ~8%, speed 2 of 5 clean passes)

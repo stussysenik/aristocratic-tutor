@@ -361,23 +361,45 @@ batch of 5 graded exercises (SKILL.md) and leaves one artifact.
 | 2 | React + TS component API | browser | DE, PD, EC, RA, JS | Tabs component + type tests |
 | 3 | Motion + interaction polish | browser | DE, PD, CD, JS | tab indicator, toast, before/after |
 | 4 | Design system + marketing page | browser | DE, CD, RA | launch page, tokens, CMS schema |
-| 5 | Quantitative reasoning | math | JS, AI, R | probability + estimation drill set |
+| 5 | Quantitative reasoning | math | JS, AI, R | probability + estimation drill set, puzzle set |
 | 6 | LLM API + tool calling | applied AI | AI, FDE, EC, RA | mini agent, 2 tools |
 | 7 | Agent harness + context | applied AI | AI, FDE, RA | long-running loop + trace |
 | 8 | Evals + RAG/memory | applied AI | AI, R, FDE, RA | eval harness on a golden set |
-| 9 | Python service + SQL | systems | AI, FDE, EC, RA | API + Postgres + Redis |
+| 9 | Python service + SQL | systems | AI, FDE, EC, RA | API + Postgres + Redis, tests |
 | 10 | Inference basics | systems | AI, R, JS | latency/throughput benchmark |
 | 11 | FDE engagement | forward deployed | FDE, RA | discovery -> architecture -> demo -> runbook |
 | 12 | Paper reproduction | research | R, AI | toy experiment + note |
 | 13 | Research write-up | research | R, AI | 2-page report |
 | 14 | Portfolio + interview loop | all | all | 3 case studies, resume mapped |
+| 15 | Mock interview loop | all | all | 45-min coding + 45-min design + behavioral, recorded |
+| 16 | DSA: arrays, strings, hash maps | algorithms | JS, AI, EC | 10 timed problems + notes |
+| 17 | DSA: recursion, trees, graphs, heaps | algorithms | JS, AI, EC | 10 timed problems + notes |
+| 18 | DSA: dynamic programming + complexity | algorithms | JS, AI, EC | 8 timed problems + recurrence notes |
+| 19 | System design interview | systems | AI, FDE, EC, RA, JS | 2 designs with tradeoff tables |
+| 20 | Production craft: tests, CI, observability | systems | AI, FDE, EC, RA | the session-9 service, hardened |
+| 21 | Sales-adjacent: discovery, demo, objections | GTM | SA | demo script + objection bank |
+| 22 | Research critique + second reproduction | research | R, AI | reviewed claims + second toy experiment |
 
 Serves: DE design engineer, PD product designer, CD creative, AI staff AI/ML,
-FDE forward deployed, R research, EC early career, RA Ramp, JS Jane Street.
-Ramp adds no new session: it is served by 1-4, 6-9, 11, 14. Jane Street adds
-session 5 and sharpens 2, 3, 10.
+FDE forward deployed, R research, EC early career, RA Ramp, JS Jane Street,
+SA sales-adjacent. Ramp adds no new session: it is served by 1-4, 6-9, 11, 14,
+19, 20. Jane Street is served by 2, 3, 5, 10, 15-19; OCaml is out of scope
+(owner, 2026-12-08), so Jane Street SWE stays a stretch target.
 
-Pace: 2 sessions/week ~ 7 weeks; 1/week ~ 13 weeks.
+Rigor contract - a session is done only when all of these hold:
+- Every exercise reaches stage 4 (solo); one core concept reaches stage 5
+  (teach-back in your own words)
+- The artifact is committed with a README: what it is, how to run it, what it
+  proves
+- Code artifacts ship with tests; no artifact passes on "looks right"
+- Due holes are re-tested at session open; every miss is logged as a hole
+- From session 5 on: timed drills at interview pace, hints cost an attempt
+- Sessions 15 and 19 are scored mock interviews, recorded and reviewed
+- DSA sessions: each problem runs twice - untimed for the idea, timed for pace
+- Research sessions: every claim cites a primary source; a reproduction counts
+  only when the number matches the paper
+
+Pace: 2 sessions/week ~ 11 weeks; 1/week ~ 22 weeks.
 
 ## Baseline diagnostic (session 0, 5 probes)
 
