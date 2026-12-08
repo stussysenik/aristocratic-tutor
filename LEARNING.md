@@ -408,3 +408,5 @@ Append-only. One dated line/entry per learning.
 - 2026-12-07 H-1 (2/5 flex repair, miss): thought the feature list absorbs the overflow -> the CTA pays all 24px because shrink weight = flex-shrink x basis, and features has basis 0%. Re-test: recognize-level MC, due next turn.
 - State: flexbox shrink · stage 1 (seen) · streak 0 · holes H-1 · due 1
 - 2026-12-07 convention: every append-only line and card carries the date; exact times come from git commit timestamps (git is the clock); a revision is a new line marking supersession, never an edit
+- 2026-12-07 H-1 re-test (2/5, MC): answered "both pay, because both have flex-shrink: 1" -> fail again; the factor alone is not what charges an item. Narrow question (compute both weights from shrink x base) skipped by owner, stays open. H-1 persists, due next session.
+- State: flexbox shrink · stage 1 (seen) · streak 0 · holes H-1 · due 1
