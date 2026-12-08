@@ -206,3 +206,7 @@ Append-only. Decisions and why.
 ## 2026-12-08 - Curriculum locked, worksheet v1
 - tasks/002-target-cohort.md: curriculum and question set locked v1; revisions append as dated versions, nothing edited in place
 - worksheet/: new self-study question bank - index.md plus session-01.md (5 questions with answers, hole refs); one file per session, questions first, answers after
+
+## 2026-12-08 - Lock is versioned, not frozen
+- Owner clarification: the curriculum is locked to this date, time and goal as a versioned baseline - it stays self-updating through appended revisions
+- tasks/002-target-cohort.md and worksheet/index.md reworded from "frozen" to versioned lock

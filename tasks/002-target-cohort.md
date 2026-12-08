@@ -354,8 +354,9 @@ Self-studied equivalent of a PhD - what a lab actually reads:
 One cohort, one shared spine, then role branches. Each session is a tutoring
 batch of 5 graded exercises (SKILL.md) and leaves one artifact.
 
-Locked v1 (2026-12-08): the curriculum and its question set are frozen.
-Revisions append as dated lines (v2, v3, ...); nothing is edited in place.
+Locked v1 (2026-12-08): the curriculum is locked to this date, time and goal -
+a versioned baseline, not a freeze. It stays self-updating: revisions append
+as dated lines (v2, v3, ...); nothing is edited in place.
 The self-study question bank lives in `worksheet/`.
 
 | # | Session | Track | Serves | Artifact |

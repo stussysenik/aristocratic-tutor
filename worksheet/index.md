@@ -1,7 +1,8 @@
 # Worksheet - question bank index
 
-v1 locked 2026-12-08. The curriculum is frozen (`tasks/002-target-cohort.md`,
-Cohort plan); revisions append as new versions - nothing is edited in place.
+v1 locked 2026-12-08 - locked to this date, time and goal, not frozen: the
+curriculum stays self-updating and revisions append as new versions
+(`tasks/002-target-cohort.md`, Cohort plan); nothing is edited in place.
 
 One file per session: questions first, answers after. Use it however you like:
 self-study (answer, then check), or ask the tutor for a session ("start
