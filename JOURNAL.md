@@ -186,3 +186,7 @@ Append-only. Decisions and why.
 - preview/pricing-card.html: class chips pinned to each region (.card/.features/.cta); lead numbers now measured from the BEFORE card (inner 218, list 200, overflow 30, CTA 19)
 - SKILL.md: markup annotation is part of the presentation contract
 - Re-measured after annotation: numbers shift with rendering context; the artifact measures itself, so it stays honest - git history keeps each version
+
+## 2026-12-07 17:24 - Grow scenario artifact
+- preview/grow-card.html + .png: session 1, 3/5 - the same 260px card without and with .features{flex-grow:1}; annotated chips, measured table
+- No-grow: list 200, leftover 10 unused. Grow: list 210, leftover 0. CTA stays 48 in both - grow weight is the grow factor alone
