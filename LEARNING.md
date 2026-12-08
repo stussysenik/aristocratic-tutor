@@ -418,3 +418,5 @@ Append-only. One dated line/entry per learning.
 - 2026-12-08 4/5 justify-content: answered justify-content (default flex-start) on the 3rd try -> pass with strong hints. H-2: main vs cross axis still fragile (align-items chosen first).
 - State: flexbox · stage 2 (recognize with clues) · streak 1 · holes H-1, H-2 · due 1
 - 2026-12-08 5/5 margin auto (MC): answered A (auto = 0) -> miss H-3: auto margins absorb available space (the reason margin: 0 auto centers a block); in a flex container that happens before justify-content. Question stays open.
+- 2026-12-08 5/5 margin auto: asked for the definition -> disclosed (auto margins absorb free space; flex resolves them before justify-content). Graded AIDED: owner rule - getting it after a definition counts as not knowing. Answer: B (CTA pushed to bottom, 0 left to distribute). H-3 stays open.
+- State: flexbox · stage 2 (recognize) · streak 0 · holes H-1, H-2, H-3 · due 1
