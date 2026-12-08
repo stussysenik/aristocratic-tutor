@@ -7,6 +7,7 @@
   Revised 2026-12-07 16:18: CTA basis made explicit (flex: 0 1 48px). Re-measured: deficit 20px (192 + 48 - 220), CTA 28px in BEFORE. The earlier 24px came from a different scratch page - the artifact is the source.
   Revised 2026-12-07 16:30: layout redesign - page hierarchy, panel sheets, hairline tables, no dashed outlines.
   Revised 2026-12-07 16:36: re-measured after restyle - list content 196px, deficit 24px, CTA 22px (clamped at its min-content 22, since 48 - 24 = 24 would need to go below it).
+  Revised 2026-12-07 16:55: each rendered region carries its class as a pinned chip; lead numbers now measured from the BEFORE card instead of typed.
 -->
 <!doctype html>
 <meta charset="utf-8">
@@ -40,8 +41,13 @@
   .panel p.note { margin: 0 0 16px; color: var(--muted); font: 11.5px/1.5 var(--mono); min-height: 2.8em; }
   .panel p.note b { color: var(--ink); }
 
-  .card { display: flex; flex-direction: column; height: 220px; width: 100%;
+  .card { display: flex; flex-direction: column; height: 220px; width: 100%; position: relative;
           border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: #fff; }
+  .chip { position: absolute; z-index: 2; pointer-events: none; font: 9.5px/1 var(--mono);
+          background: #fffbe8; border: 1px solid #e8d9a0; color: #6b5b16; border-radius: 4px; padding: 2px 5px; }
+  .chip-card { top: 5px; left: 6px; }
+  .chip-features { top: 5px; right: 6px; }
+  .chip-cta { bottom: 5px; right: 6px; }
   .features { flex: 1; margin: 0; padding: 10px 14px; font-size: 11.5px; line-height: 18px; color: #3a3a3a; list-style: none; }
   .features li::before { content: "–"; color: var(--faint); margin-right: 8px; }
   .cta { flex: 0 1 48px; height: 48px; background: var(--ink); color: #fff; border: 0; font: 12px var(--sans); letter-spacing: .04em; }
@@ -62,7 +68,7 @@
   <header>
     <p class="kicker">Session 1 · exercise 2/5 · flex repair</p>
     <h1>Why the CTA shrinks</h1>
-    <p class="lead">A 220px column: a 10-item feature list and a 48px button. The list's content is 192px, so 192 + 48 = 240px - 20px too tall. Watch who pays the 20px.</p>
+    <p class="lead">A 220px column: a 10-item feature list and a 48px button. The list's content is <b class="lead-feat"></b>px - that plus 48 against the card's inner <b class="lead-inner"></b>px. Watch who pays the <b class="lead-def"></b>px overflow.</p>
   </header>
   <div class="row">
     <div class="panel before">
@@ -70,6 +76,9 @@
       <h2>Before</h2>
       <p class="note">no fix · CTA <b class="cta-h"></b>px · list <b class="feat-h"></b>px</p>
       <div class="card">
+        <span class="chip chip-card">.card</span>
+        <span class="chip chip-features">.features</span>
+        <span class="chip chip-cta">.cta</span>
         <ul class="features">
           <li>Unlimited projects</li><li>Priority support</li><li>Custom domains</li>
           <li>Advanced analytics</li><li>Team roles</li><li>Audit log</li>
@@ -83,6 +92,9 @@
       <h2><code>.cta { flex-shrink: 0 }</code></h2>
       <p class="note">CTA <b class="cta-h"></b>px · list <b class="feat-h"></b>px · list overflows</p>
       <div class="card">
+        <span class="chip chip-card">.card</span>
+        <span class="chip chip-features">.features</span>
+        <span class="chip chip-cta">.cta</span>
         <ul class="features">
           <li>Unlimited projects</li><li>Priority support</li><li>Custom domains</li>
           <li>Advanced analytics</li><li>Team roles</li><li>Audit log</li>
@@ -96,6 +108,9 @@
       <h2><code>.features { min-height: 0; overflow: auto }</code></h2>
       <p class="note">CTA <b class="cta-h"></b>px · list <b class="feat-h"></b>px · list scrolls</p>
       <div class="card">
+        <span class="chip chip-card">.card</span>
+        <span class="chip chip-features">.features</span>
+        <span class="chip chip-cta">.cta</span>
         <ul class="features">
           <li>Unlimited projects</li><li>Priority support</li><li>Custom domains</li>
           <li>Advanced analytics</li><li>Team roles</li><li>Audit log</li>
@@ -108,12 +123,18 @@
   <footer>All heights are measured in the page at load time - no number below is hardcoded.</footer>
 </div>
 <script>
+  const first = document.querySelector('.panel .card');
+  const feat = Math.round(first.querySelector('.features').scrollHeight);
+  for (const el of document.querySelectorAll('.lead-feat')) el.textContent = feat;
+  for (const el of document.querySelectorAll('.lead-inner')) el.textContent = first.clientHeight;
+  for (const el of document.querySelectorAll('.lead-def')) el.textContent = feat + 48 - first.clientHeight;
+
   for (const panel of document.querySelectorAll('.panel')) {
     const card = panel.querySelector('.card');
     panel.querySelector('.cta-h').textContent = Math.round(panel.querySelector('.cta').getBoundingClientRect().height);
     panel.querySelector('.feat-h').textContent = Math.round(panel.querySelector('.features').getBoundingClientRect().height);
 
-    const rows = [...card.children].map(el => {
+    const rows = [...card.children].filter(el => !el.classList.contains('chip')).map(el => {
       const cs = getComputedStyle(el);
       const basisPx = parseFloat(cs.flexBasis) || 0;
       const weight = Math.round(parseFloat(cs.flexShrink) * basisPx);

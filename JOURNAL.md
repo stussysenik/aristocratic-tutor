@@ -173,3 +173,7 @@ Append-only. Decisions and why.
 ## 2026-12-07 16:52 - Separator is mandatory
 - SKILL.md: the `---` separator above `Question:` is now a hard invalidity rule, no exceptions
 - Trigger: the separator was omitted twice after a correct answer turn
+
+## 2026-12-07 17:02 - Class annotations in previews
+- preview/pricing-card.html: every rendered region carries a pinned chip with its class (.card, .features, .cta); lead numbers now measured from the BEFORE card (inner 218, not the 220 border box)
+- SKILL.md: markup annotation is now part of the presentation contract
