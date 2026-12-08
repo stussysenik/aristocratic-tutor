@@ -169,3 +169,7 @@ Append-only. Decisions and why.
 ## 2026-12-07 16:44 - Questions must name their relationship
 - SKILL.md: new "Question clarity" invariant - every question names the relationship or concept it probes, options answer that relationship, anchor to the artifact row
 - Trigger: an MC with bare-number options left the learner unable to tell what was being asked
+
+## 2026-12-07 16:52 - Separator is mandatory
+- SKILL.md: the `---` separator above `Question:` is now a hard invalidity rule, no exceptions
+- Trigger: the separator was omitted twice after a correct answer turn

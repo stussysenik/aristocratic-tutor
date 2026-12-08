@@ -21,7 +21,7 @@ Question:
 <the question>
 ```
 
-Pre-send check, every time: separator present, label is `Question:`, question last and alone, and the question names the relationship it probes.
+Pre-send check, every time: separator present, label is `Question:`, question last and alone, and the question names the relationship it probes. The separator is mandatory: `---` on its own line immediately above the label - a question without it is an invalid reply, no exceptions.
 
 ## Question clarity (invariant)
 
