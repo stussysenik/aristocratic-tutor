@@ -410,3 +410,5 @@ Append-only. One dated line/entry per learning.
 - 2026-12-07 convention: every append-only line and card carries the date; exact times come from git commit timestamps (git is the clock); a revision is a new line marking supersession, never an edit
 - 2026-12-07 H-1 re-test (2/5, MC): answered "both pay, because both have flex-shrink: 1" -> fail again; the factor alone is not what charges an item. Narrow question (compute both weights from shrink x base) skipped by owner, stays open. H-1 persists, due next session.
 - State: flexbox shrink · stage 1 (seen) · streak 0 · holes H-1 · due 1
+- 2026-12-07 3/5 flex-grow (MC, artifact preview/grow-card.png): answered B (grow weight = grow factor alone; list 1 vs CTA 0) -> pass. Contrast: shrink weight multiplies by basis, grow weight does not. Hole: none new; H-1 still open.
+- State: flexbox grow · stage 2 (recognize) · streak 1 · holes H-1 · due 1
