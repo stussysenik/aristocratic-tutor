@@ -210,3 +210,6 @@ Append-only. Decisions and why.
 ## 2026-12-08 - Lock is versioned, not frozen
 - Owner clarification: the curriculum is locked to this date, time and goal as a versioned baseline - it stays self-updating through appended revisions
 - tasks/002-target-cohort.md and worksheet/index.md reworded from "frozen" to versioned lock
+
+## 2026-12-10 - Shrink weight miss again
+- LEARNING.md: H-1 re-test answered C (equal shrink factors) - the factor alone is still not the weight (shrink x basis: 0 vs 48); worked example given, close variant asked, H-1 stays open
