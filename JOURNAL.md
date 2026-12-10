@@ -231,3 +231,7 @@ Append-only. Decisions and why.
 
 ## 2026-12-10 - Generic inference hole
 - LEARNING.md: polymorphic-as answered C (T widens to ElementType) -> H-5 logged: T is inferred from the `as` argument, so it is exactly "a"; narrow inference question asked
+
+## 2026-12-10 - Inference confirmed
+- LEARNING.md: narrow answered A (T inferred from the argument); H-5 stays open
+- 5/5 opened: JSX spread order (which className wins), answer pending

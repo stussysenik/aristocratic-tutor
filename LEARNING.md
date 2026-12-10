@@ -436,3 +436,6 @@ Append-only. One dated line/entry per learning.
 - 2026-12-10 4/5 polymorphic-as (MC): answered C (T widens to the whole element union) -> miss H-5: T is inferred from the given `as`, so it is exactly "a" and the anchor's props apply. Narrow inference question asked.
 - State: polymorphic-as · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4, H-5 · due 1
 - 2026-12-10 4/5 polymorphic-as narrow (asked): what T is when as="a" - answer pending.
+- 2026-12-10 4/5 polymorphic-as narrow (MC): answered A (T = "a", inferred from the argument) -> correct; the constraint only bounds what inference may pick. H-5 stays open.
+- State: polymorphic-as · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4, H-5 · due 1
+- 2026-12-10 5/5 spread-order (asked): <C {...rest} className="box" /> - which className wins - answer pending.
