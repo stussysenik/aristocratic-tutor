@@ -447,3 +447,4 @@ Append-only. One dated line/entry per learning.
   - General: [working] TypeScript Handbook "Object Types" + "Generics" (typescriptlang.org/docs/handbook) - the two chapters behind today's holes
   - Specific (H-4): [working] TS Handbook "Unions and Intersections" - excess property checks; then rewrite the `?: never` union from memory
   - Specific (H-5): [working] Total TypeScript beginner exercises 6-8 (totaltypescript.com) - generic inference drills
+- 2026-12-10 Reading lists moved: READING.md is now the one home (session 2 items migrated); the list above stays as history.

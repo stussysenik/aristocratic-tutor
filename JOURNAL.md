@@ -244,3 +244,10 @@ Append-only. Decisions and why.
 ## 2026-12-10 - Reading list tracked
 - SKILL.md: reading lists live in the session-close entry of LEARNING.md; completion appends `read: <item>`, never edits the list
 - Why: owner asked for append-only progress tracking; LEARNING.md is already the one home, a second file would duplicate it
+- Superseded same day: owner argued the queue deserves its own ledger - see "Reading ledger opened"
+
+## 2026-12-10 - Reading ledger opened
+- READING.md: new append-only ledger (`add`/`read` lines), seeded with the session 2 items; unread = an add with no matching read
+- SKILL.md: reading lists now land in READING.md, not the session-close entry of LEARNING.md
+- LEARNING.md: supersession line appended; the old list stays as history
+- Why: owner point - the log is a narrative, the reading queue is a standing track queried often; one home, displaced not duplicated

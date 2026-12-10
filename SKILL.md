@@ -150,7 +150,7 @@ Reading list (per session):
 - Specific: 1-3 items targeting this session's holes.
 - Tag each item: [quick] skim, [working] practice, [staff] deep/advanced.
 - Same rules as primer mode: ordered, one line why, n is a ceiling.
-- The list lands in the session-close entry of `LEARNING.md` (append-only); completion is a new dated line `read: <item>`, never an edit of the list.
+- The list lands in `READING.md` (append-only ledger): an `add` line per item at session close, a `read` line when done; never an edit.
 
 Goals & estimates:
 - A goal is one line in `GOALS.md`: `Goal: <title> - <target> by <horizon>`.
