@@ -217,3 +217,6 @@ Append-only. Decisions and why.
 ## 2026-12-10 - Aided variant logged
 - LEARNING.md: footer-weight variant answered A (correct) but aided by the worked example - no streak, H-1 stays open
 - Session 2 opened with the react-union probe (exclusive props union), answer pending
+
+## 2026-12-10 - Props union hole
+- LEARNING.md: react-union answered C ({ icon } | { label }) -> H-4 logged: a union of object types is not exclusive; close the other branch with `?: never`; narrow predict question asked

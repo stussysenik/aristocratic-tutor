@@ -425,3 +425,5 @@ Append-only. One dated line/entry per learning.
 - 2026-12-10 1/5 close variant (MC): answered A (footer weight 2 x 60px = 120 vs main 0) -> correct mechanism; graded AIDED (worked example preceded it), no streak, H-1 stays open.
 - State: flexbox shrink · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3 · due 1
 - 2026-12-10 2/5 react-union (asked): discriminated props for an icon-xor-label Button, which type rejects both - answer pending.
+- 2026-12-10 2/5 react-union (MC): answered C ({ icon } | { label }) -> miss H-4: a union of object types is not exclusive - the literal { icon, label } is accepted because every member's keys count as known. Narrow predict question asked.
+- State: react-union · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4 · due 1
