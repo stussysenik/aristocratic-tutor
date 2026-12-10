@@ -213,3 +213,7 @@ Append-only. Decisions and why.
 
 ## 2026-12-10 - Shrink weight miss again
 - LEARNING.md: H-1 re-test answered C (equal shrink factors) - the factor alone is still not the weight (shrink x basis: 0 vs 48); worked example given, close variant asked, H-1 stays open
+
+## 2026-12-10 - Aided variant logged
+- LEARNING.md: footer-weight variant answered A (correct) but aided by the worked example - no streak, H-1 stays open
+- Session 2 opened with the react-union probe (exclusive props union), answer pending

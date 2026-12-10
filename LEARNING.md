@@ -422,3 +422,6 @@ Append-only. One dated line/entry per learning.
 - State: flexbox · stage 2 (recognize) · streak 0 · holes H-1, H-2, H-3 · due 1
 - 2026-12-10 1/5 H-1 re-test (MC): answered C (both pay evenly - equal flex-shrink) -> miss again; the factor alone is not the weight: features 1 x 0% = 0, CTA 1 x 48px = 48. Worked example shown, close variant asked.
 - State: flexbox shrink · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3 · due 1
+- 2026-12-10 1/5 close variant (MC): answered A (footer weight 2 x 60px = 120 vs main 0) -> correct mechanism; graded AIDED (worked example preceded it), no streak, H-1 stays open.
+- State: flexbox shrink · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3 · due 1
+- 2026-12-10 2/5 react-union (asked): discriminated props for an icon-xor-label Button, which type rejects both - answer pending.
