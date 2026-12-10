@@ -283,3 +283,8 @@ Append-only. Decisions and why.
 
 ## 2026-12-10 - Interruption hole
 - LEARNING.md: interrupted-transition answered B (run to completion) -> H-7 logged; contrast probe asked (the same interruption against a keyframe animation)
+
+## 2026-12-10 - Session 3 closed
+- LEARNING.md: interrupt contrast answered C -> miss, explained (transition retargets from the present value; a removed animation snaps); session 3 closed 5/5, 2 clean passes of 8 reps
+- READING.md: session 3 reading list appended (4 items, hole refs kept)
+- GOALS.md: estimates re-read from the log - speed 24% (5 of 21), progress ~9%, confidence MEDIUM (21 reps)

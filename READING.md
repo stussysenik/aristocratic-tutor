@@ -14,3 +14,7 @@ Unread = an `add` with no matching `read` below it (grep the item). Tags:
 2026-12-10 add [working] TS Handbook "Object Types" + "Generics" (typescriptlang.org/docs/handbook) - the chapters behind H-4/H-5 (session 2)
 2026-12-10 add [working] TS Handbook "Unions and Intersections" - excess property checks; then rewrite the `?: never` union from memory (session 2, H-4)
 2026-12-10 add [working] Total TypeScript beginner exercises 6-8 (totaltypescript.com) - generic inference drills (session 2, H-5)
+2026-12-10 add [staff] web.dev "High-performance animations" - compositor-only properties; the transform/opacity section (session 3)
+2026-12-10 add [working] MDN "Using CSS transitions" - the transition model: retargeting on interruption, transition events (session 3, H-7)
+2026-12-10 add [quick] the double-rAF mount pattern - why a style flush precedes adding the class (session 3, H-6)
+2026-12-10 add [working] MDN "@keyframes" + "animation-fill-mode" - the animation side of the from/interruption contrast (session 3, H-6, H-7)

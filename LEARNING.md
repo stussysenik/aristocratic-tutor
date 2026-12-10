@@ -470,3 +470,11 @@ Append-only. One dated line/entry per learning.
 - 2026-12-10 5/5 interrupted-transition (MC): answered B (finish, then reverse) -> miss H-7: a transition retargets from the current computed value, it never runs to completion first. Contrast question asked.
 - State: motion · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4, H-5, H-6, H-7 · due 1
 - 2026-12-10 5/5 interrupt contrast (asked): transition version vs animation version on hover-out - answer pending.
+- 2026-12-10 5/5 interrupt contrast (MC): answered C -> miss; explained: a transition retargets from the present value (a new transition to the new target), while an animation that is removed simply drops its values and snaps. H-7 stays open.
+- State: motion · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4, H-5, H-6, H-7 · due 1
+- Session 3 closed 5/5: 2 clean passes (transform, reduced-motion), the H-1 re-test missed and parked, mount and interrupt each missed twice then explained. Clean passes this session: 2 of 8 reps.
+- Reading list (session 3, motion + interaction polish) -> READING.md:
+  - General: [staff] web.dev "High-performance animations" - stick to compositor-only properties; the transform/opacity section
+  - General: [working] MDN "Using CSS transitions" - the transition model: retargeting on interruption, transition events
+  - Specific (H-6): [quick] the double-rAF mount pattern - why a style flush precedes adding the class
+  - Specific (H-6, H-7): [working] MDN "@keyframes" + "animation-fill-mode" - the animation side of the from/interruption contrast
