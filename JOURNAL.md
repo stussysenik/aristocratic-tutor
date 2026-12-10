@@ -266,3 +266,6 @@ Append-only. Decisions and why.
 ## 2026-12-10 - Motion probe passed
 - LEARNING.md: motion-property answered A (transform composited, left/margin trigger layout) -> clean pass
 - 3/5 opened: does a toast mounted with its open class fade in, answer pending
+
+## 2026-12-10 - Mount transition hole
+- LEARNING.md: mount-transition answered B (first-frame intercept) -> H-6 logged: transitions animate a style change, not an initial value; narrow pattern question asked

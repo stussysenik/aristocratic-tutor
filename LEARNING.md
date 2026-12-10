@@ -455,3 +455,6 @@ Append-only. One dated line/entry per learning.
 - 2026-12-10 2/5 motion-property (MC): answered A (transform is composited; left/margin trigger layout) -> clean pass.
 - State: motion · stage 1 (seen) · streak 1 · holes H-1, H-2, H-3, H-4, H-5 · due 1
 - 2026-12-10 3/5 mount-transition (asked): toast mounted with its open class - does it fade in - answer pending.
+- 2026-12-10 3/5 mount-transition (MC): answered B (transition intercepts the first frame) -> miss H-6: a transition animates a change between two computed styles; an element inserted already-open has no previous 0. Narrow question asked.
+- State: motion · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4, H-5, H-6 · due 1
+- 2026-12-10 3/5 mount-transition narrow (asked): which insert pattern fades - answer pending.
