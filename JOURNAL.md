@@ -224,3 +224,7 @@ Append-only. Decisions and why.
 ## 2026-12-10 - Union mechanism explained
 - LEARNING.md: narrow predict answered A ({ icon, label } slips through); explained the two checks (member assignability + excess check over all member keys); H-4 stays open
 - 3/5 opened: controlled/uncontrolled TextField union as the transfer probe, answer pending
+
+## 2026-12-10 - Transfer probe passed
+- LEARNING.md: textfield-union answered A (aided - the explanation preceded it); H-4 stays open
+- 4/5 opened: the polymorphic `as` prop (tag <-> props relationship), answer pending

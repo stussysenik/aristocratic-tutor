@@ -430,3 +430,6 @@ Append-only. One dated line/entry per learning.
 - 2026-12-10 2/5 react-union narrow (MC): answered A ({ icon, label } slips through) -> correct; explained: assignability to one member plus the excess check that unions all member keys; `?: never` closes the other branch. H-4 stays open (needs a spaced clean re-test).
 - State: react-union · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4 · due 1
 - 2026-12-10 3/5 textfield-union (asked): controlled/uncontrolled TextField, why the uncontrolled branch needs value?: never - answer pending.
+- 2026-12-10 3/5 textfield-union (MC): answered A ({ value, defaultValue } would slip through) -> correct; graded AIDED (the explanation preceded it), no streak, H-4 stays open for a spaced re-test.
+- State: react-union · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4 · due 1
+- 2026-12-10 4/5 polymorphic-as (asked): with as='a', which props does a polymorphic Box accept - answer pending.
