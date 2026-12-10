@@ -262,3 +262,7 @@ Append-only. Decisions and why.
 
 ## 2026-12-10 - Order misconception
 - LEARNING.md: swapped-bases variant answered C (first item pays) -> miss; weight is per item (shrink x basis), order is irrelevant. H-1 parked for this session (dosed), motion continues
+
+## 2026-12-10 - Motion probe passed
+- LEARNING.md: motion-property answered A (transform composited, left/margin trigger layout) -> clean pass
+- 3/5 opened: does a toast mounted with its open class fade in, answer pending

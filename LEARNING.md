@@ -452,3 +452,6 @@ Append-only. One dated line/entry per learning.
 - State: flexbox shrink · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4, H-5 · due 1
 - 2026-12-10 1/5 H-1 variant (swapped bases): answered C (first item pays) -> miss again; weight is per item (shrink x basis), row order never enters. Explanation given; H-1 parked for this session (dosed - one re-test per session), due next session.
 - 2026-12-10 2/5 motion-property (asked): which property animates a slide without layout - answer pending.
+- 2026-12-10 2/5 motion-property (MC): answered A (transform is composited; left/margin trigger layout) -> clean pass.
+- State: motion · stage 1 (seen) · streak 1 · holes H-1, H-2, H-3, H-4, H-5 · due 1
+- 2026-12-10 3/5 mount-transition (asked): toast mounted with its open class - does it fade in - answer pending.
