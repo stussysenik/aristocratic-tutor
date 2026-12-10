@@ -482,3 +482,5 @@ Append-only. One dated line/entry per learning.
 - 2026-12-10 1/5 H-1 re-test #3 (MC): answered B (equal 40/40) -> miss; shrink weight is per item: shrink × basis = A 300 vs B 100, so A pays 3/4 of 80 = 60 and B pays 20 (correct: A). H-1 stays open, due next session.
 - State: flexbox shrink · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4, H-5, H-6, H-7 · due 1
 - 2026-12-10 2/5 H-6 re-test (contrast, asked): toast mounted already-open vs mounted closed then opened next frame - which fades? - answer pending.
+- 2026-12-10 2/5 H-6 re-test (contrast MC): answered B (a transition needs a prior computed style; born-open has none) -> clean pass #1. H-6 halves, due in 2 sessions.
+- State: design system · stage 1 (seen) · streak 1 · holes H-1, H-2, H-3, H-4, H-5, H-6, H-7 · due 1
