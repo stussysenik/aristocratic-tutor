@@ -20,9 +20,9 @@ Roadmap, in order:
 9. Interview loop: mock coding + design + behavioral, portfolio, 3 case studies
 10. Teach: explain every track back
 
-Estimates (2026-12-10, confidence: MEDIUM - 21 reps in this cohort):
+Estimates (2026-12-10, confidence: MEDIUM - 26 reps in this cohort):
 - Progress: ~9% (weighted mastery over the cohort nodes; holes H-1..H-7 weigh against the clean passes)
-- Learning speed: 24% clean passes (5 of 21 graded exercises)
+- Learning speed: 35% clean passes (9 of 26 graded exercises)
 - Reps to next stage: ~17
 
 Confidence rises with reps: low under 10, medium under 30, high at 30+.
