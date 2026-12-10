@@ -448,3 +448,5 @@ Append-only. One dated line/entry per learning.
   - Specific (H-4): [working] TS Handbook "Unions and Intersections" - excess property checks; then rewrite the `?: never` union from memory
   - Specific (H-5): [working] Total TypeScript beginner exercises 6-8 (totaltypescript.com) - generic inference drills
 - 2026-12-10 Reading lists moved: READING.md is now the one home (session 2 items migrated); the list above stays as history.
+- 2026-12-10 1/5 H-1 re-test #2 (numeric predict, 240px row): answered B (equal 30/30) -> miss; the same equal-share belief. Artifact preview/shrink-split.html rendered: measured 160/80 - weights 200:100, paid 40/20. Worked example shown, close variant asked.
+- State: flexbox shrink · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4, H-5 · due 1

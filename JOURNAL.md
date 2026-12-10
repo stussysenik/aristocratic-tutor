@@ -255,3 +255,7 @@ Append-only. Decisions and why.
 ## 2026-12-10 - Ledger keeps context
 - READING.md: header now states date + session + conditions are mandatory on every line; context is never stripped when appending
 - Owner instruction 2026-12-10
+
+## 2026-12-10 - Shrink split rendered
+- preview/shrink-split.html + .png: the 240px row (nav 200, main 100, both shrink 1), widths measured in-page - 160/80, weights 200:100, paid 40/20; the equal-share prediction is marked wrong on the artifact
+- LEARNING.md: H-1 re-test #2 missed again (equal-share belief); paint instead of prose, close variant asked
