@@ -228,3 +228,6 @@ Append-only. Decisions and why.
 ## 2026-12-10 - Transfer probe passed
 - LEARNING.md: textfield-union answered A (aided - the explanation preceded it); H-4 stays open
 - 4/5 opened: the polymorphic `as` prop (tag <-> props relationship), answer pending
+
+## 2026-12-10 - Generic inference hole
+- LEARNING.md: polymorphic-as answered C (T widens to ElementType) -> H-5 logged: T is inferred from the `as` argument, so it is exactly "a"; narrow inference question asked

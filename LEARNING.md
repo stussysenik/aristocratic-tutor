@@ -433,3 +433,6 @@ Append-only. One dated line/entry per learning.
 - 2026-12-10 3/5 textfield-union (MC): answered A ({ value, defaultValue } would slip through) -> correct; graded AIDED (the explanation preceded it), no streak, H-4 stays open for a spaced re-test.
 - State: react-union · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4 · due 1
 - 2026-12-10 4/5 polymorphic-as (asked): with as='a', which props does a polymorphic Box accept - answer pending.
+- 2026-12-10 4/5 polymorphic-as (MC): answered C (T widens to the whole element union) -> miss H-5: T is inferred from the given `as`, so it is exactly "a" and the anchor's props apply. Narrow inference question asked.
+- State: polymorphic-as · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4, H-5 · due 1
+- 2026-12-10 4/5 polymorphic-as narrow (asked): what T is when as="a" - answer pending.
