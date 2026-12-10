@@ -251,3 +251,7 @@ Append-only. Decisions and why.
 - SKILL.md: reading lists now land in READING.md, not the session-close entry of LEARNING.md
 - LEARNING.md: supersession line appended; the old list stays as history
 - Why: owner point - the log is a narrative, the reading queue is a standing track queried often; one home, displaced not duplicated
+
+## 2026-12-10 - Ledger keeps context
+- READING.md: header now states date + session + conditions are mandatory on every line; context is never stripped when appending
+- Owner instruction 2026-12-10

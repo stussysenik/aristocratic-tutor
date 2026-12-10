@@ -1,6 +1,8 @@
 # Reading - the queue ledger
 
-Append-only. One line per event, never edit a line:
+Append-only. One line per event, never edit a line; every line keeps its date,
+session and conditions (hole refs, why) - context is never stripped when
+appending:
 
 - `YYYY-MM-DD add [tag] <item> - why (session N, hole H-n)`
 - `YYYY-MM-DD read <item>`
