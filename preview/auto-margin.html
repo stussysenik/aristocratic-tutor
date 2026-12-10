@@ -1,0 +1,83 @@
+<!--
+  Session 5, exercise 3/5 (H-3: auto margins). Saved 2026-12-11.
+  Shows: a 300x120 flex row with justify-content: center on the container and
+  margin-left: auto on item 2. Ghost items, never placed, free-space chip only -
+  the artifact never answers the question.
+-->
+<!doctype html>
+<meta charset="utf-8">
+<title>Session 5 - 3/5: auto margins eat first</title>
+<style>
+  :root {
+    --ink: #1a1a1a; --muted: #6b6b6b; --faint: #9b9b9b;
+    --line: #e6e4df; --paper: #f4f3ef; --card: #ffffff;
+    --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { font: 13px/1.55 var(--sans); margin: 0; background: var(--paper); color: var(--ink); }
+  .page { max-width: 720px; margin: 0 auto; padding: 44px 40px 36px; }
+  .kicker { font: 11px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--faint); margin: 0 0 10px; }
+  h1 { font-size: 24px; font-weight: 600; letter-spacing: -.01em; margin: 0 0 8px; }
+  .lead { margin: 0 0 24px; color: var(--muted); max-width: 62ch; }
+
+  .code { background: #1f1f1d; color: #e8e6df; border-radius: 10px; padding: 14px 16px;
+          font: 12px/1.7 var(--mono); margin: 0 0 24px; white-space: pre; overflow-x: auto; }
+  .code .dim { color: #8a887f; }
+  .code .hot { color: #a8d9a0; }
+
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; margin-bottom: 16px; }
+  .panel h2 { font-size: 14px; font-weight: 600; margin: 0 0 16px; }
+  .panel h2 code { font: 12px var(--mono); color: var(--muted); font-weight: 400; }
+
+  .stage { position: relative; height: 190px; }
+  .frame { position: absolute; left: 0; top: 30px; width: 300px; height: 120px;
+           outline: 1px dashed var(--faint); display: flex; gap: 0; padding: 0; }
+  .ghost { width: 40px; height: 40px; align-self: center; border: 1px dashed #b8b4a9; border-radius: 4px;
+           display: flex; align-items: center; justify-content: center;
+           font: 11px var(--mono); color: var(--faint); background: repeating-linear-gradient(45deg, #faf9f5 0 5px, #f1efe9 5px 10px); }
+  .ghost.auto { border-color: #c9a53a; outline: 1px solid #e8d9a0; }
+
+  .chip { position: absolute; font: 9.5px/1 var(--mono);
+          background: #fffbe8; border: 1px solid #e8d9a0; color: #6b5b16; border-radius: 4px; padding: 2px 5px; }
+  .chip.ax { background: #fff; border-color: #c9c6bd; color: #6b6b6b; }
+  .chip.q { background: #f0f8ee; border-color: #63a35a; color: #2f5c28; }
+  .chip.frame { top: 8px; left: 6px; }
+  .chip.auto { top: 8px; left: 96px; }
+  .chip.free { top: 158px; left: 6px; }
+
+  footer { margin-top: 28px; font: 11px var(--mono); color: var(--faint); }
+</style>
+<div class="page">
+  <header>
+    <p class="kicker">Session 5 &middot; 3/5 &middot; H-3</p>
+    <h1>Auto margins eat first</h1>
+    <p class="lead">One flex row, three items, 40px each. One property on the container,
+      one property on an item. The items are ghost placeholders - nothing is placed yet.</p>
+  </header>
+
+  <pre class="code">.row {
+  display: flex;
+  <span class="hot">justify-content: center;</span>
+}
+<span class="dim">/* item 2 */</span>
+.item-2 {
+  <span class="hot">margin-left: auto;</span>
+}</pre>
+
+  <section class="panel">
+    <h2>the container <code>300 &times; 120</code> &middot; free space <code>180</code></h2>
+    <div class="stage">
+      <div class="frame">
+        <div class="ghost">1</div>
+        <div class="ghost auto">2</div>
+        <div class="ghost">3</div>
+      </div>
+      <span class="chip frame">.row { display: flex }</span>
+      <span class="chip auto">item 2: margin-left: auto</span>
+      <span class="chip q free">180px of free space - who gets it?</span>
+    </div>
+  </section>
+
+  <footer>preview/auto-margin.html &middot; items are never placed - the question decides where they land</footer>
+</div>

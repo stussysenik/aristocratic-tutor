@@ -314,3 +314,8 @@ Append-only. Decisions and why.
 - Close variant answer A (miss #6 on H-1) - weights A 200 vs B 400, measured 180/60 (paid 20/40); H-1 rests now, dosing exhausted
 - preview/justify-axis.html + .png: session 5 exercise 2/5 (H-2) - 260x160 flex row, justify-content: center + align-items: flex-end, ghost items never placed so the artifact never answers the question
 - LEARNING.md: close variant graded (miss) + H-2 asked
+
+## 2026-12-11 - Auto margin
+- H-2 answer B (clean pass) - justify-content is main axis, align-items is cross axis
+- preview/auto-margin.html + .png: session 5 exercise 3/5 (H-3) - 300px row, justify-content: center + margin-left: auto on item 2; ghosts never placed, only a free-space chip, so the artifact never answers the question
+- LEARNING.md: H-2 graded (clean pass) + H-3 asked

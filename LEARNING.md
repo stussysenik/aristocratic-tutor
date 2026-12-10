@@ -504,3 +504,6 @@ Append-only. One dated line/entry per learning.
 - 2026-12-11 1/5 H-1 close variant (MC): answered A (basis decides: A 40, B 20) -> miss #6; measured 180/60 - weights A 200 vs B 400, A pays 20, B pays 40. H-1 rests now (dosing exhausted; 6 misses total).
 - State: flexbox shrink · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4, H-5, H-6, H-7 · due 1
 - 2026-12-11 2/5 H-2 (asked): 260x160 flex row, justify-content: center + align-items: flex-end - which axis does each property move items on, and where do they land? Artifact: preview/justify-axis.html - answer pending.
+- 2026-12-11 2/5 H-2 (MC): answered B (justify-content = main axis, align-items = cross axis) -> clean pass.
+- State: flexbox · stage 1 (seen) · streak 1 · holes H-1, H-2, H-3, H-4, H-5, H-6, H-7 · due 1
+- 2026-12-11 3/5 H-3 (asked): 300px row, three 40px items, justify-content: center + margin-left: auto on item 2 - who gets the 180px of free space? Artifact: preview/auto-margin.html - answer pending.
