@@ -272,3 +272,7 @@ Append-only. Decisions and why.
 
 ## 2026-12-10 - Transition needs a from
 - LEARNING.md: mount-transition narrow answered B again -> explained (no previous computed value on insert; a flush only defers the change one frame); contrast probe on @keyframes with an explicit from
+
+## 2026-12-10 - Contrast confirmed
+- LEARNING.md: mount-animation answered A (animation carries its own from), graded aided; H-6 stays open for a spaced re-test
+- 4/5 opened: prefers-reduced-motion fallback for a slide-in, answer pending
