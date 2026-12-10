@@ -478,3 +478,7 @@ Append-only. One dated line/entry per learning.
   - General: [working] MDN "Using CSS transitions" - the transition model: retargeting on interruption, transition events
   - Specific (H-6): [quick] the double-rAF mount pattern - why a style flush precedes adding the class
   - Specific (H-6, H-7): [working] MDN "@keyframes" + "animation-fill-mode" - the animation side of the from/interruption contrast
+- 2026-12-10 Session 4 open (design system + marketing page). 1/5 H-1 re-test #3 (asked): 320px row, A basis 300px shrink 1, B basis 100px shrink 1 - which item pays what share of the 80px overflow? - answer pending.
+- 2026-12-10 1/5 H-1 re-test #3 (MC): answered B (equal 40/40) -> miss; shrink weight is per item: shrink × basis = A 300 vs B 100, so A pays 3/4 of 80 = 60 and B pays 20 (correct: A). H-1 stays open, due next session.
+- State: flexbox shrink · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4, H-5, H-6, H-7 · due 1
+- 2026-12-10 2/5 H-6 re-test (contrast, asked): toast mounted already-open vs mounted closed then opened next frame - which fades? - answer pending.
