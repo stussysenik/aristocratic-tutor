@@ -439,3 +439,11 @@ Append-only. One dated line/entry per learning.
 - 2026-12-10 4/5 polymorphic-as narrow (MC): answered A (T = "a", inferred from the argument) -> correct; the constraint only bounds what inference may pick. H-5 stays open.
 - State: polymorphic-as · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4, H-5 · due 1
 - 2026-12-10 5/5 spread-order (asked): <C {...rest} className="box" /> - which className wins - answer pending.
+- 2026-12-10 5/5 spread-order (MC): answered A (later field overwrites) -> clean pass.
+- State: react component API · stage 2 (recognize) · streak 1 · holes H-1, H-2, H-3, H-4, H-5 · due 1
+- Session 2 closed 5/5: 1 re-test miss (worked variant aided), 2 union miss (narrow pass), 3 aided, 4 polymorphic miss (narrow pass), 5 clean. Clean passes this session: 1 of 8 reps.
+- Reading list (session 2, React + TS component API):
+  - General: [staff] react.dev TypeScript guide (react.dev/learn/typescript) - the official typed-props, children and generics patterns; read it beside the useReducer section
+  - General: [working] TypeScript Handbook "Object Types" + "Generics" (typescriptlang.org/docs/handbook) - the two chapters behind today's holes
+  - Specific (H-4): [working] TS Handbook "Unions and Intersections" - excess property checks; then rewrite the `?: never` union from memory
+  - Specific (H-5): [working] Total TypeScript beginner exercises 6-8 (totaltypescript.com) - generic inference drills

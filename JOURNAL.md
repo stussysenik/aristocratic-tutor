@@ -235,3 +235,8 @@ Append-only. Decisions and why.
 ## 2026-12-10 - Inference confirmed
 - LEARNING.md: narrow answered A (T inferred from the argument); H-5 stays open
 - 5/5 opened: JSX spread order (which className wins), answer pending
+
+## 2026-12-10 - Session 2 closed
+- LEARNING.md: spread-order answered A -> clean pass; session 2 closed 5/5 (1 clean pass of 8 reps - aided passes do not count)
+- GOALS.md: estimates re-read from the log - speed 23% (3 of 13), progress ~8% held, confidence now MEDIUM (13 reps)
+- Reading list appended: react.dev TypeScript guide, TS Handbook Object Types + Generics, Unions and Intersections (H-4), Total TypeScript exercises (H-5)
