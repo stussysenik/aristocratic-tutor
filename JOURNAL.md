@@ -304,3 +304,8 @@ Append-only. Decisions and why.
 ## 2026-12-11 - Shrink contrast
 - preview/shrink-contrast.html + .png: session 5 follow-up artifact - two rows, same frame and bases, only B's shrink factor differs (1 vs 3); paid cells never computed, so it never answers the question
 - LEARNING.md: H-1 narrow contrast asked (which quantity decides the split)
+
+## 2026-12-11 - Shrink reversal
+- Contrast answer D (miss #5 on H-1) - worked example given with measured widths: row P 160/80, row Q 176/64 (weight = shrink x basis)
+- preview/shrink-reversal.html + .png: close variant - A basis 200px shrink 1 vs B basis 100px shrink 4; B's basis is half A's but its factor is 4x, so basis-alone and equal-share answers both reverse; paid cells never computed
+- LEARNING.md: contrast graded (miss) + close variant asked
