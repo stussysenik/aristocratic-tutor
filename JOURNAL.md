@@ -280,3 +280,6 @@ Append-only. Decisions and why.
 ## 2026-12-10 - Reduced motion passed
 - LEARNING.md: reduced-motion answered A (keep function, drop motion) -> clean pass
 - 5/5 opened: interrupted transition retargeting, answer pending
+
+## 2026-12-10 - Interruption hole
+- LEARNING.md: interrupted-transition answered B (run to completion) -> H-7 logged; contrast probe asked (the same interruption against a keyframe animation)
