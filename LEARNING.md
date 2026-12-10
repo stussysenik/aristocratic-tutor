@@ -491,3 +491,6 @@ Append-only. One dated line/entry per learning.
 - State: design system · stage 2 (recognize) · streak 0 · holes H-1, H-2, H-3, H-4, H-5, H-6, H-7 · due 1
 - 2026-12-10 5/5 hero-cta (asked): hero with three equal solid buttons - Start free, Book a demo, Read docs - what is wrong? - answer pending.
 - 2026-12-10 Owner: options are fine early, but answers should become fully free-form as stages rise - MC only at stage 2 (recognize); stage 3+ asks open answers, stage 4+ no hints.
+- 2026-12-10 5/5 hero-cta (MC): answered B (one intent per hero; primary plus demoted secondary/tertiary) -> clean pass.
+- State: design system · stage 2 (recognize) · streak 1 · holes H-1, H-2, H-3, H-4, H-5, H-6, H-7 · due 1
+- Session 4 closed 5/5: H-1 re-test #3 missed (stays open), H-6 clean pass #1, token, layers, hero-cta clean. Clean passes this session: 4 of 5 reps.

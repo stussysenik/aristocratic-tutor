@@ -18,3 +18,7 @@ Unread = an `add` with no matching `read` below it (grep the item). Tags:
 2026-12-10 add [working] MDN "Using CSS transitions" - the transition model: retargeting on interruption, transition events (session 3, H-7)
 2026-12-10 add [quick] the double-rAF mount pattern - why a style flush precedes adding the class (session 3, H-6)
 2026-12-10 add [working] MDN "@keyframes" + "animation-fill-mode" - the animation side of the from/interruption contrast (session 3, H-6, H-7)
+2026-12-10 add [working] MDN "Controlling ratios of flex items along the main axis" - the shrink x basis arithmetic behind H-1; redo the 240px example from memory (session 4, H-1)
+2026-12-10 add [working] Refactoring UI (refactoringui.com) - hierarchy, spacing, color for marketing surfaces; read "Hierarchy is everything" first (session 4)
+2026-12-10 add [staff] Atomic Design (atomicdesign.bradfrost.com) - tokens to components; chapters 2-3 only, mapped to today's three token layers (session 4)
+2026-12-10 add [quick] Compare the hero of linear.app and stripe.com - count the primary CTAs on each; note what gets demoted (session 4)
