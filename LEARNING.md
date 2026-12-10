@@ -501,3 +501,6 @@ Append-only. One dated line/entry per learning.
 - 2026-12-11 1/5 H-1 narrow contrast (MC): answered D (neither - the factors average out, both pay 30) -> miss #5; measured widths: row P 160/80, row Q 176/64 - weight = shrink × basis (row P 200 vs 100, row Q 200 vs 300). Worked example given.
 - State: flexbox shrink · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4, H-5, H-6, H-7 · due 1
 - 2026-12-11 1/5 H-1 close variant (asked): 240px frame, A basis 200px shrink 1, B basis 100px shrink 4 - B has the smaller basis but the larger factor; which split of the 60px? Artifact: preview/shrink-reversal.html - answer pending.
+- 2026-12-11 1/5 H-1 close variant (MC): answered A (basis decides: A 40, B 20) -> miss #6; measured 180/60 - weights A 200 vs B 400, A pays 20, B pays 40. H-1 rests now (dosing exhausted; 6 misses total).
+- State: flexbox shrink · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4, H-5, H-6, H-7 · due 1
+- 2026-12-11 2/5 H-2 (asked): 260x160 flex row, justify-content: center + align-items: flex-end - which axis does each property move items on, and where do they land? Artifact: preview/justify-axis.html - answer pending.

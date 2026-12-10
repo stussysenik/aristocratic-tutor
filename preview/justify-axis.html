@@ -1,0 +1,89 @@
+<!--
+  Session 5, exercise 2/5 (H-2: main axis vs cross axis). Saved 2026-12-11.
+  Shows: a 260x160 flex row with three items, the two properties under test, and the
+  axes as question chips. The items are ghost placeholders - never placed - so the
+  artifact never answers the question.
+-->
+<!doctype html>
+<meta charset="utf-8">
+<title>Session 5 - 2/5: two properties, two axes</title>
+<style>
+  :root {
+    --ink: #1a1a1a; --muted: #6b6b6b; --faint: #9b9b9b;
+    --line: #e6e4df; --paper: #f4f3ef; --card: #ffffff;
+    --abg: #e8ecf5; --bbg: #f5efe4; --cbg: #eaf2e8;
+    --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { font: 13px/1.55 var(--sans); margin: 0; background: var(--paper); color: var(--ink); }
+  .page { max-width: 720px; margin: 0 auto; padding: 44px 40px 36px; }
+  .kicker { font: 11px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--faint); margin: 0 0 10px; }
+  h1 { font-size: 24px; font-weight: 600; letter-spacing: -.01em; margin: 0 0 8px; }
+  .lead { margin: 0 0 24px; color: var(--muted); max-width: 62ch; }
+  .lead code { font: 12px var(--mono); }
+
+  .code { background: #1f1f1d; color: #e8e6df; border-radius: 10px; padding: 14px 16px;
+          font: 12px/1.7 var(--mono); margin: 0 0 24px; white-space: pre; overflow-x: auto; }
+  .code .dim { color: #8a887f; }
+  .code .hot { color: #a8d9a0; }
+
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; margin-bottom: 16px; }
+  .panel h2 { font-size: 14px; font-weight: 600; margin: 0 0 16px; }
+  .panel h2 code { font: 12px var(--mono); color: var(--muted); font-weight: 400; }
+
+  .stage { position: relative; height: 210px; }
+  .frame { position: absolute; left: 0; top: 20px; width: 260px; height: 160px; outline: 1px dashed var(--faint); }
+  .axis-h { position: absolute; top: 0; left: 0; width: 260px; height: 12px; }
+  .axis-h::before { content: ""; position: absolute; top: 6px; left: 0; width: 260px; border-top: 1px solid #c9c6bd; }
+  .axis-v { position: absolute; top: 20px; left: -14px; width: 12px; height: 160px; }
+  .axis-v::before { content: ""; position: absolute; left: 6px; top: 0; height: 160px; border-left: 1px solid #c9c6bd; }
+
+  .ghosts { position: absolute; left: 0; top: 20px; width: 260px; height: 160px;
+            display: flex; gap: 8px; padding: 8px; }
+  .ghost { width: 44px; height: 30px; border: 1px dashed #b8b4a9; border-radius: 4px;
+           display: flex; align-items: center; justify-content: center;
+           font: 11px var(--mono); color: var(--faint); background: repeating-linear-gradient(45deg, #faf9f5 0 5px, #f1efe9 5px 10px); }
+
+  .chip { position: absolute; font: 9.5px/1 var(--mono);
+          background: #fffbe8; border: 1px solid #e8d9a0; color: #6b5b16; border-radius: 4px; padding: 2px 5px; }
+  .chip.ax { background: #fff; border-color: #c9c6bd; color: #6b6b6b; }
+  .chip.q { background: #f0f8ee; border-color: #63a35a; color: #2f5c28; }
+  .chip.frame { top: 14px; left: 6px; }
+  .chip.h { top: -2px; right: 0; }
+  .chip.v { top: 70px; left: -52px; }
+
+  footer { margin-top: 28px; font: 11px var(--mono); color: var(--faint); }
+</style>
+<div class="page">
+  <header>
+    <p class="kicker">Session 5 &middot; 2/5 &middot; H-2</p>
+    <h1>Two properties, two axes</h1>
+    <p class="lead">One flex row, three items. Both properties are set on the container.
+      The items below are ghost placeholders - nothing is placed yet.</p>
+  </header>
+
+  <pre class="code">.row {
+  display: flex;
+  <span class="hot">justify-content: center;</span>
+  <span class="hot">align-items: flex-end;</span>
+}</pre>
+
+  <section class="panel">
+    <h2>the container <code>260 &times; 160</code></h2>
+    <div class="stage">
+      <div class="axis-h"><span class="chip ax h">horizontal</span></div>
+      <div class="axis-v"><span class="chip ax v">vertical</span></div>
+      <div class="frame"><span class="chip frame">.row { display: flex }</span></div>
+      <div class="ghosts">
+        <div class="ghost">1</div>
+        <div class="ghost">2</div>
+        <div class="ghost">3</div>
+      </div>
+      <span class="chip q" style="top: 186px; left: 0">main axis = ?</span>
+      <span class="chip q" style="top: 186px; left: 110px">cross axis = ?</span>
+    </div>
+  </section>
+
+  <footer>preview/justify-axis.html &middot; items are never placed - the question decides where they land</footer>
+</div>

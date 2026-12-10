@@ -309,3 +309,8 @@ Append-only. Decisions and why.
 - Contrast answer D (miss #5 on H-1) - worked example given with measured widths: row P 160/80, row Q 176/64 (weight = shrink x basis)
 - preview/shrink-reversal.html + .png: close variant - A basis 200px shrink 1 vs B basis 100px shrink 4; B's basis is half A's but its factor is 4x, so basis-alone and equal-share answers both reverse; paid cells never computed
 - LEARNING.md: contrast graded (miss) + close variant asked
+
+## 2026-12-11 - Justify axis
+- Close variant answer A (miss #6 on H-1) - weights A 200 vs B 400, measured 180/60 (paid 20/40); H-1 rests now, dosing exhausted
+- preview/justify-axis.html + .png: session 5 exercise 2/5 (H-2) - 260x160 flex row, justify-content: center + align-items: flex-end, ghost items never placed so the artifact never answers the question
+- LEARNING.md: close variant graded (miss) + H-2 asked
