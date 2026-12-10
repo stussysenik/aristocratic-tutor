@@ -300,3 +300,7 @@ Append-only. Decisions and why.
 - .gitignore: ignores .direnv/ (generated)
 - preview/shrink-reverse.html + .png: session 5 exercise artifact (H-1 re-test #4, pre-shrink setup only so it never answers the question)
 - LEARNING.md: session 5 progress (1/5, H-1 re-test #4 missed - weight = shrink x basis again)
+
+## 2026-12-11 - Shrink contrast
+- preview/shrink-contrast.html + .png: session 5 follow-up artifact - two rows, same frame and bases, only B's shrink factor differs (1 vs 3); paid cells never computed, so it never answers the question
+- LEARNING.md: H-1 narrow contrast asked (which quantity decides the split)

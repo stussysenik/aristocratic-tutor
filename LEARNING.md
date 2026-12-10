@@ -497,3 +497,4 @@ Append-only. One dated line/entry per learning.
 - 2026-12-10 Session 5 open (due queue H-1, H-2, H-3, H-4, H-5, H-7; H-6 rests until its 2-session interval). 1/5 H-1 re-test #4 (asked): 240px row, A basis 200px shrink 1, B basis 100px shrink 3 - which split of the 60px overflow? Artifact preview/shrink-reverse.html. - answer pending.
 - 2026-12-10 1/5 H-1 re-test #4 (MC): answered A (A 40, B 20 - the bases' ratio) -> miss; the split is by weight = shrink × basis (A 200 vs B 300), so A pays 24 and B pays 36. Narrow contrast question asked.
 - State: flexbox shrink · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4, H-5, H-6, H-7 · due 1
+- 2026-12-11 1/5 H-1 narrow contrast (asked): two rows, same frame and bases, only B's shrink factor differs (1 vs 3) - which quantity decides the split? Artifact: preview/shrink-contrast.html - answer pending.
