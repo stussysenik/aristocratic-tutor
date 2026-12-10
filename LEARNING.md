@@ -490,3 +490,4 @@ Append-only. One dated line/entry per learning.
 - 2026-12-10 4/5 token-layers (MC): answered B (themes swap at the semantic layer; a primitive pin drops out and skips the shared decision) -> clean pass.
 - State: design system · stage 2 (recognize) · streak 0 · holes H-1, H-2, H-3, H-4, H-5, H-6, H-7 · due 1
 - 2026-12-10 5/5 hero-cta (asked): hero with three equal solid buttons - Start free, Book a demo, Read docs - what is wrong? - answer pending.
+- 2026-12-10 Owner: options are fine early, but answers should become fully free-form as stages rise - MC only at stage 2 (recognize); stage 3+ asks open answers, stage 4+ no hints.
