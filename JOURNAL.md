@@ -240,3 +240,7 @@ Append-only. Decisions and why.
 - LEARNING.md: spread-order answered A -> clean pass; session 2 closed 5/5 (1 clean pass of 8 reps - aided passes do not count)
 - GOALS.md: estimates re-read from the log - speed 23% (3 of 13), progress ~8% held, confidence now MEDIUM (13 reps)
 - Reading list appended: react.dev TypeScript guide, TS Handbook Object Types + Generics, Unions and Intersections (H-4), Total TypeScript exercises (H-5)
+
+## 2026-12-10 - Reading list tracked
+- SKILL.md: reading lists live in the session-close entry of LEARNING.md; completion appends `read: <item>`, never edits the list
+- Why: owner asked for append-only progress tracking; LEARNING.md is already the one home, a second file would duplicate it
