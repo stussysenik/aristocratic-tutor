@@ -464,3 +464,6 @@ Append-only. One dated line/entry per learning.
 - 2026-12-10 3/5 mount-animation (MC): answered A (an animation carries its own from) -> correct; graded AIDED (the transition explanation preceded). H-6 stays open.
 - State: motion · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4, H-5, H-6 · due 1
 - 2026-12-10 4/5 reduced-motion (asked): prefers-reduced-motion fallback for a slide-in - answer pending.
+- 2026-12-10 4/5 reduced-motion (MC): answered A (keep the state change, drop the motion) -> clean pass.
+- State: motion · stage 1 (seen) · streak 1 · holes H-1, H-2, H-3, H-4, H-5, H-6 · due 1
+- 2026-12-10 5/5 interrupted-transition (asked): hover-out 50ms into a 200ms transition - answer pending.
