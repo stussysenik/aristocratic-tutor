@@ -294,3 +294,9 @@ Append-only. Decisions and why.
 - Owner: options only at stage 2 (recognize); stage 3+ asks free-form answers - logged as a format preference
 - READING.md: session 4 reading list appended (4 items)
 - GOALS.md: estimates refreshed - speed 35% (9 of 26), confidence MEDIUM (26 reps)
+
+## 2026-12-10 - Nix dev environment + preview artifacts
+- README.md: added a Development environment (Nix) section; flake.nix pins the dev shell, .envrc enables direnv, flake.lock committed for reproducibility
+- .gitignore: ignores .direnv/ (generated)
+- preview/shrink-reverse.html + .png: session 5 exercise artifact (H-1 re-test #4, pre-shrink setup only so it never answers the question)
+- LEARNING.md: session 5 progress (1/5, H-1 re-test #4 missed - weight = shrink x basis again)

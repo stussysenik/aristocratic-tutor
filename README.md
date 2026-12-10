@@ -34,3 +34,13 @@ The companion repo is `anki-zero-to-hero` (stussysenik/anki-zero-to-hero): promp
 ```
 
 Requires `lean` (Lean 4; elan). This workspace was checked with Lean 4.36.0.
+
+
+## Development environment (Nix)
+
+Pinned toolchain via [`flake.nix`](./flake.nix); dependencies still come from the language package manager.
+
+```sh
+nix develop    # enter the shell
+direnv allow   # optional: auto-load on cd (needs direnv)
+```

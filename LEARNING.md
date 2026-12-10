@@ -494,3 +494,6 @@ Append-only. One dated line/entry per learning.
 - 2026-12-10 5/5 hero-cta (MC): answered B (one intent per hero; primary plus demoted secondary/tertiary) -> clean pass.
 - State: design system · stage 2 (recognize) · streak 1 · holes H-1, H-2, H-3, H-4, H-5, H-6, H-7 · due 1
 - Session 4 closed 5/5: H-1 re-test #3 missed (stays open), H-6 clean pass #1, token, layers, hero-cta clean. Clean passes this session: 4 of 5 reps.
+- 2026-12-10 Session 5 open (due queue H-1, H-2, H-3, H-4, H-5, H-7; H-6 rests until its 2-session interval). 1/5 H-1 re-test #4 (asked): 240px row, A basis 200px shrink 1, B basis 100px shrink 3 - which split of the 60px overflow? Artifact preview/shrink-reverse.html. - answer pending.
+- 2026-12-10 1/5 H-1 re-test #4 (MC): answered A (A 40, B 20 - the bases' ratio) -> miss; the split is by weight = shrink × basis (A 200 vs B 300), so A pays 24 and B pays 36. Narrow contrast question asked.
+- State: flexbox shrink · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4, H-5, H-6, H-7 · due 1
