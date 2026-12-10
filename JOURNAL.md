@@ -269,3 +269,6 @@ Append-only. Decisions and why.
 
 ## 2026-12-10 - Mount transition hole
 - LEARNING.md: mount-transition answered B (first-frame intercept) -> H-6 logged: transitions animate a style change, not an initial value; narrow pattern question asked
+
+## 2026-12-10 - Transition needs a from
+- LEARNING.md: mount-transition narrow answered B again -> explained (no previous computed value on insert; a flush only defers the change one frame); contrast probe on @keyframes with an explicit from

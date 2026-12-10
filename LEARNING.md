@@ -458,3 +458,6 @@ Append-only. One dated line/entry per learning.
 - 2026-12-10 3/5 mount-transition (MC): answered B (transition intercepts the first frame) -> miss H-6: a transition animates a change between two computed styles; an element inserted already-open has no previous 0. Narrow question asked.
 - State: motion · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4, H-5, H-6 · due 1
 - 2026-12-10 3/5 mount-transition narrow (asked): which insert pattern fades - answer pending.
+- 2026-12-10 3/5 mount-transition narrow (MC): answered B again (both fade) -> miss; explained: on insert the first computed style is the specified one, no prior value exists; a style flush only helps by moving the class change to a later frame. Contrast probe asked.
+- State: motion · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4, H-5, H-6 · due 1
+- 2026-12-10 3/5 mount-animation (asked): @keyframes with an explicit from - does it fade on mount - answer pending.
