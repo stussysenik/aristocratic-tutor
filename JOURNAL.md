@@ -220,3 +220,7 @@ Append-only. Decisions and why.
 
 ## 2026-12-10 - Props union hole
 - LEARNING.md: react-union answered C ({ icon } | { label }) -> H-4 logged: a union of object types is not exclusive; close the other branch with `?: never`; narrow predict question asked
+
+## 2026-12-10 - Union mechanism explained
+- LEARNING.md: narrow predict answered A ({ icon, label } slips through); explained the two checks (member assignability + excess check over all member keys); H-4 stays open
+- 3/5 opened: controlled/uncontrolled TextField union as the transfer probe, answer pending
