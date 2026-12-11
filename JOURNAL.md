@@ -329,3 +329,6 @@ Append-only. Decisions and why.
 - LEARNING.md: switch logged; next exercise picks a new topic (due queue H-4, H-5, H-7 still available)
 ## 2026-12-11 - Session 6 opened
 - LEARNING.md: session 6 opened without flexbox (owner request); plan react-union, polymorphic-as, motion, design system, css-grid; H-4 re-test asked (1/5)
+
+## 2026-12-11 - Reading links index
+- READING.md: appended a Links index (16 URLs) for every queued item; ledger lines untouched; each URL checked with curl (HTTP 200) before writing

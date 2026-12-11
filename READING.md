@@ -22,3 +22,22 @@ Unread = an `add` with no matching `read` below it (grep the item). Tags:
 2026-12-10 add [working] Refactoring UI (refactoringui.com) - hierarchy, spacing, color for marketing surfaces; read "Hierarchy is everything" first (session 4)
 2026-12-10 add [staff] Atomic Design (atomicdesign.bradfrost.com) - tokens to components; chapters 2-3 only, mapped to today's three token layers (session 4)
 2026-12-10 add [quick] Compare the hero of linear.app and stripe.com - count the primary CTAs on each; note what gets demoted (session 4)
+
+## Links - every item above, in order (2026-12-11)
+
+1. react.dev TypeScript guide - https://react.dev/learn/typescript
+2. TS Handbook "Object Types" - https://www.typescriptlang.org/docs/handbook/2/objects.html
+3. TS Handbook "Generics" - https://www.typescriptlang.org/docs/handbook/2/generics.html
+4. TS Handbook "Unions and Intersections" - https://www.typescriptlang.org/docs/handbook/unions-and-intersections.html
+5. TS Handbook excess property checks - https://www.typescriptlang.org/docs/handbook/2/objects.html#excess-property-checks
+6. Total TypeScript exercises - https://www.totaltypescript.com/tutorials
+7. web.dev "High-performance animations" - https://web.dev/articles/animations-guide
+8. MDN "Using CSS transitions" - https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_transitions/Using_CSS_transitions
+9. double-rAF mount pattern (MDN requestAnimationFrame) - https://developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame
+10. MDN "@keyframes" - https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes
+11. MDN "animation-fill-mode" - https://developer.mozilla.org/en-US/docs/Web/CSS/animation-fill-mode
+12. MDN "Controlling ratios of flex items along the main axis" - https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout/Controlling_ratios_of_flex_items_along_the_main_axis
+13. Refactoring UI - https://www.refactoringui.com/
+14. Atomic Design - https://atomicdesign.bradfrost.com/
+15. linear.app - https://linear.app/
+16. stripe.com - https://stripe.com/
