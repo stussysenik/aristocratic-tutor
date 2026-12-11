@@ -323,3 +323,7 @@ Append-only. Decisions and why.
 ## 2026-12-11 - Auto margin narrow
 - H-3 answer A (miss #1) - the answer assumed justify-content gets the 180px first
 - LEARNING.md: miss logged + narrower question asked; no new artifact - the probe stays on the same scenario (preview/auto-margin.html)
+
+## 2026-12-11 - Topic switch
+- H-3 narrow question skipped on request - no grade, H-3 stays open in the due queue
+- LEARNING.md: switch logged; next exercise picks a new topic (due queue H-4, H-5, H-7 still available)
