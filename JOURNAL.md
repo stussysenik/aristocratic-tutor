@@ -332,3 +332,6 @@ Append-only. Decisions and why.
 
 ## 2026-12-11 - Reading links index
 - READING.md: appended a Links index (16 URLs) for every queued item; ledger lines untouched; each URL checked with curl (HTTP 200) before writing
+
+## 2026-12-11 - Union re-test re-angled
+- LEARNING.md: 1/5 H-4 re-test re-asked from a new angle (Loose vs Strict union, what `?: never` changes); the original question stays open, not answered
