@@ -507,3 +507,6 @@ Append-only. One dated line/entry per learning.
 - 2026-12-11 2/5 H-2 (MC): answered B (justify-content = main axis, align-items = cross axis) -> clean pass.
 - State: flexbox · stage 1 (seen) · streak 1 · holes H-1, H-2, H-3, H-4, H-5, H-6, H-7 · due 1
 - 2026-12-11 3/5 H-3 (asked): 300px row, three 40px items, justify-content: center + margin-left: auto on item 2 - who gets the 180px of free space? Artifact: preview/auto-margin.html - answer pending.
+- 2026-12-11 3/5 H-3 (MC): answered A (justify-content distributes; auto margin ignored) -> miss #1.
+- State: flexbox · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4, H-5, H-6, H-7 · due 1
+- 2026-12-11 3/5 H-3 narrow (asked): same row, only the auto margin exists - what does margin-left: auto take of the 180px, and why does that contradict "justify-content distributes and the margin is ignored"? - answer pending.

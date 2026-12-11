@@ -319,3 +319,7 @@ Append-only. Decisions and why.
 - H-2 answer B (clean pass) - justify-content is main axis, align-items is cross axis
 - preview/auto-margin.html + .png: session 5 exercise 3/5 (H-3) - 300px row, justify-content: center + margin-left: auto on item 2; ghosts never placed, only a free-space chip, so the artifact never answers the question
 - LEARNING.md: H-2 graded (clean pass) + H-3 asked
+
+## 2026-12-11 - Auto margin narrow
+- H-3 answer A (miss #1) - the answer assumed justify-content gets the 180px first
+- LEARNING.md: miss logged + narrower question asked; no new artifact - the probe stays on the same scenario (preview/auto-margin.html)
