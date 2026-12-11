@@ -327,3 +327,5 @@ Append-only. Decisions and why.
 ## 2026-12-11 - Topic switch
 - H-3 narrow question skipped on request - no grade, H-3 stays open in the due queue
 - LEARNING.md: switch logged; next exercise picks a new topic (due queue H-4, H-5, H-7 still available)
+## 2026-12-11 - Session 6 opened
+- LEARNING.md: session 6 opened without flexbox (owner request); plan react-union, polymorphic-as, motion, design system, css-grid; H-4 re-test asked (1/5)

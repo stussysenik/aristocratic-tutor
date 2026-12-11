@@ -512,3 +512,4 @@ Append-only. One dated line/entry per learning.
 - 2026-12-11 3/5 H-3 narrow (asked): same row, only the auto margin exists - what does margin-left: auto take of the 180px, and why does that contradict "justify-content distributes and the margin is ignored"? - skipped (learner asked to switch topics); no grade, H-3 stays open.
 - State: flexbox · stage 1 (seen) · streak 0 · holes H-1, H-2, H-3, H-4, H-5, H-6, H-7 · due 1
 - 2026-12-11 Owner: topic switch mid-session - next exercise comes from a new topic on request (due queue still holds H-4, H-5, H-7).
+- 2026-12-11 Session 6 open (no flexbox by owner request; flexbox holes H-1..H-3 parked). Plan: react-union, polymorphic-as, motion, design system, css-grid. 1/5 H-4 re-test (asked): why { icon, label } compiles against { icon } | { label } - answer pending.
